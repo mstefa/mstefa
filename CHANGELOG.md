@@ -15,6 +15,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Changed
 - **Security & Vulnerability Fixes**:
   - Configured dependency overrides in `pnpm-workspace.yaml` to remediate security advisories reported in GitHub Dependabot and `pnpm audit`:
+    - Updated `css-what` to `>=8.1.0` (resolved to `8.1.0`) to fix 3 CSS selector parsing/serialization advisories (GHSA-4x64-245j-54h4 / Dependabot #178, GHSA-2xp8-p559-r942 / Dependabot #177, GHSA-9j36-46c5-8qff / Dependabot #176).
+    - Updated `minimatch@>=7.0.0 <11.0.8` to `>=11.0.8` (resolved to `11.0.12`) to fix globparts amplification DoS and `minimatch.escape()` mismatch advisories (GHSA-c859-jr93-m5j4 / Dependabot #174, GHSA-g3hv-75wg-m249 / Dependabot #171).
     - Updated `vite` to `>=8.3.5` (resolved to `8.3.5`, matching Dependabot PR #97) to fix 5 advisories in `vite` and `launch-editor` (GHSA-587h-7wmj-h5pm / Dependabot #166, GHSA-698v-4r3x-3vcv / Dependabot #165, GHSA-r825-w8mm-5pxw / Dependabot #167, GHSA-rq7h-c2jc-7f22, GHSA-9jrq-w75r-8gcw).
     - Updated `zod` to `>=4.6.6` (resolved to `4.6.7`) to fix memory exhaustion vulnerability when validating oversized constrained collections (GHSA-mrhx-c7xc-m3w5).
     - Updated `sharp` to `0.35.5` to fix CVE-2026-96889 in bundled `librsvg` (GHSA-wq5f-xc86-pv6w, Dependabot #164).
@@ -24,6 +26,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
     - Updated `@eslint/plugin-kit` to `>=0.3.4` to fix regular expression denial of service in `ConfigCommentParser` (GHSA-xffm-g5w8-qvg7).
   - Updated `pnpm-lock.yaml` with patched resolutions.
 - **Dependencies & Build Tooling**:
+  - Moved `@svgr/webpack` from `dependencies` to `devDependencies` in `package.json`.
   - Moved `eslint` and `eslint-config-next` from `dependencies` to `devDependencies` in `package.json`.
   - Cleaned `next.config.js` by removing obsolete experimental `mdxRs` flag and commented-out loader wrappers.
   - Regenerated lockfile (`pnpm-lock.yaml`), pruning 233 unused packages.
