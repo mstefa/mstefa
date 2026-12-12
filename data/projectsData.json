@@ -70,7 +70,7 @@
         "Express",
         "PostgreSQL"
       ],
-      "img": "/images/projects/pokeapp-cover.svg",
+      "img": "./images/pokemon.gif",
       "repository": "https://github.com/mstefa/PokeApp",
       "page": "https://pokeapp-client.mstefanutti24-cf.workers.dev/",
       "year": 2021,

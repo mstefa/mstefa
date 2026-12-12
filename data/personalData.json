@@ -1,5 +1,5 @@
 {
-  "name": "Matias Stefanutti",
+  "name": "Matías Stefanutti",
   "title": "Senior Software Engineer — AI Agents, MCP Infrastructure & Process Automation",
   "contact": {
     "email": "mstefanutti24@gmail.com",
@@ -11,16 +11,52 @@
     "twitter": "mstefanutti"
   },
   "technologies": [
+    "Go",
     "TypeScript",
-    "GoLang",
+    "Node.js",
     "Java",
     "React",
-    "Node.js",
     "SQL"
   ],
   "skills": [
-    "Native Spanish, full professional English proficiency,  full professional French proficiency",
+    "Native Spanish, full professional English proficiency, full professional French proficiency",
     "Experience in mentoring, tutoring, and supporting newcomers in their learning and professional development",
     "Experience in other industries includes roles in mechanical engineering and team leadership"
+  ],
+  "skillCategories": [
+    {
+      "category": "Languages & Backend",
+      "items": ["Go", "TypeScript", "Node.js", "Java", "Python", "SQL", "REST", "GraphQL"]
+    },
+    {
+      "category": "AI & Automation",
+      "items": [
+        "Model Context Protocol (MCP)",
+        "LLM Agents",
+        "Skills Architecture",
+        "Multi-Turn Evaluation",
+        "Prompt Engineering"
+      ]
+    },
+    {
+      "category": "Architecture & Cloud",
+      "items": [
+        "Clean Architecture",
+        "Hexagonal Architecture",
+        "Microservices",
+        "AWS (Lambda)",
+        "Docker",
+        "CI/CD",
+        "Observability / SRE"
+      ]
+    },
+    {
+      "category": "Frontend",
+      "items": ["React", "Next.js", "Astro"]
+    },
+    {
+      "category": "Languages",
+      "items": ["Spanish (Native)", "English (Full Professional)", "French (Full Professional)"]
+    }
   ]
 }

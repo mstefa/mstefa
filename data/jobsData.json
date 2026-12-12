@@ -69,10 +69,7 @@
         "description": "Led cross-functional collaboration with product, design, and analytics teams to improve user activation flows."
       },
       {
-        "description": "Automated deployments using Infrastructure as Code (IaC) to streamline release processes and enhance reliability."
-      },
-      {
-        "description": "Ensured security and compliance with industry standards like PCI DSS for safeguarding payment data."
+        "description": "Automated deployments using Infrastructure as Code (IaC) and maintained PCI DSS compliance for payment data."
       }
     ],
     "usedSkills": [
@@ -104,7 +101,7 @@
         "description": "Led the development of a serverless AWS-based configurator process using TypeScript and KV database."
       },
       {
-        "description": "Contributed to global product recommendations, reducing costs and enhancing scalability"
+        "description": "Contributed to global product recommendations, reducing infrastructure costs and enhancing scalability."
       }
     ],
     "usedSkills": [
@@ -133,10 +130,7 @@
     "shortDescription": "Member of the backend team of a fintech and crypto project",
     "itemsDescriptions": [
       {
-        "description": "Worked on a new project to create a fiat and crypto wallet, using JavaScript and TypeScript."
-      },
-      {
-        "description": "Achieved goals of reducing infrastructure costs and learning about new crypto technologies in a startup environment."
+        "description": "Built core backend services in JavaScript and TypeScript for a fiat and crypto wallet platform, reducing infrastructure overhead in a fast-paced startup environment."
       }
     ],
     "usedSkills": [
@@ -162,10 +156,7 @@
     "shortDescription": "Part of the CX-IT team",
     "itemsDescriptions": [
       {
-        "description": "Maintained CRM channels, including phone and messaging services, built with Java."
-      },
-      {
-        "description": "Replaced a legacy monolith chat application with a microservices structure, primarily using Go."
+        "description": "Maintained CRM phone and messaging channels in Java and migrated a legacy monolithic chat application to Go microservices using Hexagonal Architecture."
       }
     ],
     "usedSkills": [
@@ -217,7 +208,7 @@
   },
   {
     "id": 1,
-    "company": "Previous Experience",
+    "company": "Siemens & Airbus Projects",
     "title": "Aeronautical Engineer",
     "companyWebSite": "",
     "timeRange": "2012 -> 2020",
@@ -226,13 +217,7 @@
     "shortDescription": "Full-time",
     "itemsDescriptions": [
       {
-        "description": "working in main players of industries like Siemens and Airbus"
-      },
-      {
-        "description": "Leading multidisciplinary team on differents sites"
-      },
-      {
-        "description": "Negotiations with customers and contractors"
+        "description": "Led multidisciplinary engineering teams across international sites, managing technical negotiations with customers and contractors."
       }
     ],
     "usedSkills": [
