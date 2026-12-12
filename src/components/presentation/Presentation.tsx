@@ -14,7 +14,7 @@ export default function Presentation() {
             —{" "}
           </span>
           <span className={styles.roleSpecialty}>
-            AI Agents, MCP &amp; Process Automation
+            AI Agents &amp; Process Automation
           </span>
         </h2>
         <p className={styles.lead}>

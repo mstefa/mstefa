@@ -18,9 +18,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 - **Professional Branding, Experience & Case Studies Standardization**:
-  - Standardized headline/title across Hero (`Presentation.tsx`), metadata (`layout.tsx`), and `personalData.json` to `"Senior Software Engineer — AI Agents, MCP & Process Automation"`, and rewrote Hero tagline, About Me (`About.tsx`), Services (`Services.tsx`), Mercado Libre bullets (`data/jobsData.json`), `/cv` summary (`src/app/cv/page.tsx`), case study copy (`data/projectsData.json`), and SVG footer labels in a direct engineering tone.
+  - Standardized headline/title across Hero (`Presentation.tsx`), metadata (`layout.tsx`), and `personalData.json` to `"Senior Software Engineer — AI Agents & Process Automation"`, and rewrote Hero tagline, About Me (`About.tsx`), Services (`Services.tsx`), Mercado Libre bullets (`data/jobsData.json`), `/cv` summary (`src/app/cv/page.tsx`), case study copy (`data/projectsData.json`), and SVG footer labels in a direct engineering tone.
   - Updated Mercado Libre experience (`01-2026 -> Present`) in `data/jobsData.json` with the new role title, 6 impact bullets, and tags (`Go`, `MCP`, `AI Agents`, `Generative AI`, `Clean Architecture`, `Observability`).
   - Updated `/cv` accent colors (`src/app/cv/page.tsx`, `src/app/cv/page.module.scss`) to the Avionics & Copper palette (`#121316`, `#1C1E24`, `#5A6070`, `#C8644B`, `#E07A5F`) while preserving the original `Georgia, serif` typography and layout, added categorized Technical Skills & Languages (`skillCategories` in `data/personalData.json` and `src/domain/PersonalInfo.ts`), updated the contact line to include `mstefanutti.com`, and polished experience (`data/jobsData.json`) and education (`data/education.json`) entries.
+  - Fixed active job tab border visibility in `src/components/jobs/jobs.module.scss` by raising `.highlight` above `.tabButton` (`z-index: 3`) and setting `border-left-color` / `border-bottom-color` to `var(--accent-primary)` on `.tabButtonActive`.
   - Replaced legacy projects (`Sneakers shop`, `Movies App`, `Weather App`) in `data/projectsData.json` with 3 technical case studies plus PokeApp (retaining its original `./images/pokemon.gif` cover, live demo, and GitHub links), extended `src/domain/Project.ts` with optional `subtitle`, and updated `MainProject.tsx` / `mainProject.module.scss` to render 16:9 `object-cover` covers without clipping.
 - **Avionics & Copper Redesign (`Look & Feel`)**:
   - Updated global CSS custom properties in `src/app/globals.css` to the `Avionics & Copper` color palette (`#121316` background, `#1C1E24` surface, `#F3F4F6` primary text, `#9CA3AF` secondary text, `#E07A5F` aeronautical copper primary accent, and `#F2CC8F` technical amber secondary accent).
@@ -64,6 +65,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   - Completed and checked off all checklist items in `docs/todo/04-prune-unused-svg-assets.md`.
 
 ### Removed
+- Removed third-party inspiration attribution from `Footer` (`src/components/footer/Footer.tsx`).
 - **Unused SVG Assets & Imports**:
   - Removed 13 unreferenced SVG assets from `src/resources/`: `arrow-left.svg`, `arrow-right.svg`, `check.svg`, `chevron-right.svg`, `chevron-up.svg`, `close.svg`, `codely.svg`, `facebook.svg`, `info.svg`, `instagram.svg`, `play.svg`, `tiktok.svg`, and `twitch.svg`.
   - Removed unused `Icon` import from `src/components/about/About.tsx`.
