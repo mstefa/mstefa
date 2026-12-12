@@ -10,22 +10,22 @@
     "shortDescription": "Senior Software Engineer — AI Agents & MCP Infrastructure at Mercado Libre.",
     "itemsDescriptions": [
       {
-        "description": "High-Volume Assistant Migration: Led the technical integration of an affiliate support assistant (~250,000 monthly conversations) into the shared Skills/Maxwell AI platform, implementing five Go backend endpoints and achieving full regional rollout across Desktop, Android, and iOS."
+        "description": "Integrated an affiliate support assistant (~250,000 monthly conversations) into our shared AI platform, building five Go backend endpoints and rolling it out across Web, Android, and iOS."
       },
       {
-        "description": "MCP Server & Core Integrations: Built and evolved production Model Context Protocol (MCP) servers in Go (Publications MCP, Transactional Buyer MCP, VIS MCP), replacing legacy intermediaries with direct core-service integrations, seller listing diagnostics, competitive-pricing verdicts, and moderation reviews."
+        "description": "Built and maintained production MCP servers in Go (Publications, Transactional Buyer, VIS), replacing fragile intermediate parsers with direct core-service integrations for order lookup, competitive pricing checks, and listing moderation."
       },
       {
-        "description": "Self-Service Workflow Automation: Engineered consent-based post-purchase delivery confirmation, electronic XML invoice submission across frontend/backend stacks, and automated pre-invoice payment guidance for logistics drivers."
+        "description": "Shipped self-service flows for post-purchase delivery confirmation, electronic XML invoice uploads across frontend and backend, and automated payout status checks for delivery drivers."
       },
       {
-        "description": "Human-Support Escalation & Reliability: Migrated and stabilized human-support handoff across contact-center services, resolving claim-ID propagation bugs, phone loops, and platform-level LLM attachment corruption."
+        "description": "Migrated and stabilized human-agent escalation across contact-center services, fixing claim-ID routing bugs, phone confirmation loops, and a platform-level bug that corrupted LLM file attachments."
       },
       {
-        "description": "Conversational Evaluation & Observability: Built a batch-testing marketplace plugin for multi-turn conversation evaluation, instrumented support funnel telemetry, and added release-level traceability across MCP tool calls."
+        "description": "Created a batch-testing plugin to run multi-turn CSV test suites against our agents, instrumented support funnel metrics, and added release-version metadata to MCP tool responses for faster incident debugging."
       },
       {
-        "description": "Platform Maintainability & Governance: Versioned client configuration in Go and established explicit ownership across 174 business rules (442 files), standardizing business vs. technical error contracts across 26 scopes."
+        "description": "Moved runtime client configuration into versioned Go code and organized ownership across 174 business rules (442 files), standardizing how business rejections and technical errors are handled across 26 scopes."
       }
     ],
     "usedSkills": [

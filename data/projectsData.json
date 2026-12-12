@@ -3,9 +3,9 @@
   "projects": [
     {
       "id": "case-study-mcp-platform",
-      "name": "Modular AI Agent Platform & MCP Server Fleet",
-      "subtitle": "Designing deterministic tool-use infrastructure in Go for high-volume conversational assistants.",
-      "description": "Architected and maintained a fleet of Model Context Protocol (MCP) servers and a modular Skills framework powering production customer-facing AI assistants across multiple Latin American markets. Replaced fragile legacy intermediaries with direct core-service integrations, strict error contracts, and versioned business rules across 174 domain rules.",
+      "name": "MCP Server Fleet & Modular AI Platform",
+      "subtitle": "Typed Go tool contracts and versioned rules for high-volume support assistants.",
+      "description": "Built a set of Go-based Model Context Protocol (MCP) servers and a modular Skills setup powering customer support assistants across Latin America. Replaced brittle text parsing and runtime config drift with typed tool contracts, batched core API calls, and versioned business rules.",
       "technologies": [
         "Go",
         "MCP",
@@ -22,9 +22,9 @@
     },
     {
       "id": "case-study-llm-eval",
-      "name": "Automated LLM Evaluation & Funnel Telemetry Engine",
-      "subtitle": "Making non-deterministic AI workflows testable, measurable, and observable in production.",
-      "description": "Built a CSV-driven batch-testing plugin and end-to-end funnel instrumentation to measure real resolution quality in multi-turn AI conversations—exposing metric blind spots, embedding release-level metadata into MCP tool calls, and preventing regressions before production rollouts.",
+      "name": "Multi-Turn LLM Evaluation & Telemetry Tooling",
+      "subtitle": "CSV-driven conversation replay, funnel instrumentation, and release attribution.",
+      "description": "Built a CLI/marketplace plugin to replay single- and multi-turn conversations from CSV test suites, alongside funnel tracking and release attribution on MCP tool calls. Used it to catch false-deflection blind spots and trace latency spikes in production.",
       "technologies": [
         "Go",
         "TypeScript",
@@ -41,9 +41,9 @@
     },
     {
       "id": "case-study-process-automation",
-      "name": "Automated Document, Billing & Post-Purchase Workflows",
-      "subtitle": "Eliminating manual operational bottlenecks through event-driven integrations and self-service AI flows.",
-      "description": "Engineered automated self-service workflows bridging front-end interfaces, structured XML tax invoice processing, and core ERP/billing APIs—turning repetitive support and administrative tasks into auditable user flows with contextual human-in-the-loop escalation.",
+      "name": "Automated Invoicing, Payouts & Post-Purchase Flows",
+      "subtitle": "Direct integrations between support interfaces, XML tax invoicing, and billing APIs.",
+      "description": "Connected conversational interfaces and web forms directly to billing, tax-invoicing (XML), and logistics APIs—turning manual support tickets and back-office lookups into automated self-service flows with clean handoff to human agents when needed.",
       "technologies": [
         "Go",
         "Node.js",

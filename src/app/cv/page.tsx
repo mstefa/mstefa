@@ -53,15 +53,15 @@ export default function CvPage() {
 
         <section className={styles.section}>
           <p className={styles.mainDescription}>
-            Senior Software Engineer specializing in AI agents, Model Context
-            Protocol (MCP) infrastructure, and scalable backend systems in Go,
-            TypeScript, and Node.js. Experienced in designing production
-            conversational platforms handling hundreds of thousands of monthly
-            interactions, automating complex B2B and post-purchase workflows,
-            and building multi-turn evaluation pipelines. Combines a pragmatic
-            Clean/Hexagonal Architecture mindset with an Aeronautical
-            Engineering background (Siemens, Airbus) focused on reliability,
-            observability, and measurable business outcomes.
+            Backend Software Engineer focused on AI agents, Model Context
+            Protocol (MCP) infrastructure, and process automation in Go,
+            TypeScript, and Node.js. At Mercado Libre, I build and maintain the
+            backend integrations and evaluation tooling behind high-volume
+            customer support assistants across Latin America. I also partner
+            with businesses to automate manual operational workflows and connect
+            legacy systems. Previously worked as an Aeronautical Engineer
+            (Siemens, Airbus), bringing a practical, fault-tolerant engineering
+            approach to software architecture.
           </p>
         </section>
 

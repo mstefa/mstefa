@@ -9,27 +9,27 @@ export default function About() {
       <div>
         <div className={styles.textContainer}>
           <p>
-            I&apos;m a Senior Software Engineer specializing in{" "}
-            <b>AI agents</b>, <b>Model Context Protocol (MCP) infrastructure</b>
-            , and backend systems that automate complex business workflows.
+            I&apos;m a backend-focused Software Engineer working on AI agents,
+            Model Context Protocol (MCP) servers, and process automation.
           </p>
           <p>
-            Currently at <b>Mercado Libre</b>, I design and ship production AI
-            capabilities for Customer Experience—building resilient MCP servers
-            in <b>Go</b>, migrating high-volume support flows into modular
-            Skills architectures, and engineering evaluation pipelines to ensure
-            reliability at regional scale.
+            Right now at Mercado Libre, I build the backend and MCP integrations
+            behind our Customer Experience assistants—connecting LLMs to core
+            transactional systems, shipping self-service flows, and building
+            evaluation tools so we can catch regressions before users do.
           </p>
           <p>
-            Beyond enterprise engineering, I partner with businesses to automate
-            operational bottlenecks—connecting ERPs, CRMs, APIs, and LLM agents
-            into practical systems that typically cut repetitive manual work.
+            Outside of my day job, I help companies automate repetitive
+            operational work. Most businesses don&apos;t need a flashy AI demo;
+            they need their ERP, billing, and support tools to talk to each
+            other without someone copying and pasting data all day. That&apos;s
+            what I build.
           </p>
           <p>
-            With roots in <b>Aeronautical Engineering</b> (Siemens, Airbus) and
-            a pragmatic, <b>Clean Architecture</b> mindset, I focus on
-            deterministic reliability, observability, and measurable business
-            outcomes rather than AI hype.
+            Before moving into software, I worked as an Aeronautical Engineer on
+            projects for Siemens and Airbus. That background stuck with me: I
+            like modular architectures, clear error handling, and systems you
+            can actually debug when things go wrong at 2 AM.
           </p>
         </div>
         <div className={styles.imgContainer}>

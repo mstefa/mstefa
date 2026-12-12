@@ -14,14 +14,12 @@ export default function Presentation() {
             —{" "}
           </span>
           <span className={styles.roleSpecialty}>
-            AI Agents &amp; Process Automation
+            AI Agents, MCP &amp; Process Automation
           </span>
         </h2>
         <p className={styles.lead}>
-          Building{" "}
-          <strong>production-grade backend systems in Go &amp; TypeScript</strong>{" "}
-          and <strong>autonomous AI workflows</strong> that turn complex
-          operations into reliable, self-service experiences.
+          I build Go and TypeScript backends, MCP integrations, and practical AI
+          automations that hold up in production.
         </p>
       </div>
       <div className={styles.arrow}>

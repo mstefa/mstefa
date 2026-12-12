@@ -80,6 +80,6 @@
     <text x="48" y="236" fill="#D1D5DB" font-family="system-ui, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Center</text>
   </g>
   <line x1="36" y1="414" x2="764" y2="414" stroke="#2A2D36" stroke-width="1"/>
-  <text x="44" y="430" fill="#8E929F" font-family="ui-monospace, monospace" font-size="10">STATUS: PRODUCTION · REGIONAL MULTI-MARKET</text>
-  <text x="756" y="430" fill="#E07A5F" font-family="ui-monospace, monospace" font-size="10" text-anchor="end">DETERMINISTIC TOOL EXECUTION</text>
+  <text x="44" y="430" fill="#8E929F" font-family="ui-monospace, monospace" font-size="10">LATAM MULTI-MARKET · PRODUCTION</text>
+  <text x="756" y="430" fill="#E07A5F" font-family="ui-monospace, monospace" font-size="10" text-anchor="end">GO · MCP · PRODUCTION</text>
 </svg>

@@ -11,30 +11,28 @@ interface ServiceItem {
 const SERVICES: ServiceItem[] = [
   {
     code: "01",
-    title: "AI Agents & Copilot Integrations",
+    title: "Internal AI Assistants & MCP Integrations",
     description:
-      "Custom LLM assistants connected to your internal tools, databases, and APIs via Model Context Protocol (MCP) to resolve customer or team requests autonomously.",
+      "Connecting LLMs to your existing databases, APIs, and internal tools so your team or customers can resolve real requests—not just chat with a PDF.",
   },
   {
     code: "02",
-    title: "End-to-End Process Automation",
+    title: "Operational & Back-Office Automation",
     description:
-      "Replacing manual, error-prone workflows (invoicing, order tracking, onboarding, reporting) with event-driven backend pipelines in Go, TypeScript, and Node.js.",
+      "Automating manual workflows like invoice validation, order tracking, onboarding, and reporting using Go, TypeScript, and Node.js.",
   },
   {
     code: "03",
-    title: "Backend Architecture & Legacy Modernization",
+    title: "Backend Architecture & Cleanup",
     description:
-      "Designing scalable microservices, refactoring fragile integrations, and adding production observability so your core systems are ready for AI adoption.",
+      "Untangling legacy integrations, designing clean microservices, and adding proper logging and metrics so your stack is reliable and ready for AI.",
   },
 ];
 
 export default function Services() {
   return (
     <section className={styles.servicesSection}>
-      <SectionTitle referenceId="services">
-        How We Can Work Together
-      </SectionTitle>
+      <SectionTitle referenceId="services">How I Can Help</SectionTitle>
       <div className={styles.grid}>
         {SERVICES.map((service) => (
           <article key={service.code} className={styles.card}>
