@@ -1,7 +1,8 @@
 export const metadata = {
-  title: "Matías Stefanutti | Senior Software Engineer — AI Agents & Process Automation",
+  title:
+    "Matías Stefanutti | Senior Software Engineer — AI Agents, MCP Infrastructure & Process Automation",
   description:
-    "Matías Stefanutti — Senior Software Engineer specializing in scalable backend architectures, MCP servers, AI agents, and process automation.",
+    "Matías Stefanutti — Senior Software Engineer specializing in AI agents, Model Context Protocol (MCP) infrastructure, production backend systems in Go & TypeScript, and process automation.",
 };
 
 export default function RootLayout({

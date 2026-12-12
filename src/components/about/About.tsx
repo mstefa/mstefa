@@ -9,39 +9,27 @@ export default function About() {
       <div>
         <div className={styles.textContainer}>
           <p>
-            I&apos;m a passionate Software Engineer who loves building platforms
-            that truly stand out and deliver great user experiences. My main
-            focus is backend development, where I&apos;ve worked with{" "}
-            <b>TypeScript</b>, <b>GoLang</b>, and <b>Java</b> to design, scale,
-            and orchestrate modern microservices and <b>AI agents</b>. On the
-            frontend, I enjoy crafting clean, engaging interfaces with React.
-            I&apos;m driven by the new era of intelligent systems, exploring how
-            autonomous agents and AI can enhance products and make them smarter.
+            I&apos;m a Senior Software Engineer specializing in{" "}
+            <b>AI agents</b>, <b>Model Context Protocol (MCP) infrastructure</b>
+            , and backend systems that automate complex business workflows.
           </p>
           <p>
-            Above all, I&apos;m driven to push platform quality and performance
-            to the next level while creating meaningful, forward-thinking
-            solutions.
+            Currently at <b>Mercado Libre</b>, I design and ship production AI
+            capabilities for Customer Experience—building resilient MCP servers
+            in <b>Go</b>, migrating high-volume support flows into modular
+            Skills architectures, and engineering evaluation pipelines to ensure
+            reliability at regional scale.
           </p>
           <p>
-            From my roots as an aeronautical engineer, my journey has been a
-            transformative one, molding me into a versatile Software Engineer.
-            Along the way, I had the chance to dive into the role of a Teaching
-            Assistant, mentoring emerging talents and guiding them into the
-            development world. My focus on effective leadership and ability to
-            adapt to various cultures have consistently led to successful
-            outcomes across a wide range of domains.
+            Beyond enterprise engineering, I partner with businesses to automate
+            operational bottlenecks—connecting ERPs, CRMs, APIs, and LLM agents
+            into practical systems that typically cut repetitive manual work.
           </p>
           <p>
-            <b>
-              <a
-                href="https://www.linkedin.com/in/matiasstefanutti/"
-                target="blank"
-              >
-                Let&apos;s connect{" "}
-              </a>
-            </b>{" "}
-            to explore new horizons and drive transformative tech solutions.
+            With roots in <b>Aeronautical Engineering</b> (Siemens, Airbus) and
+            a pragmatic, <b>Clean Architecture</b> mindset, I focus on
+            deterministic reliability, observability, and measurable business
+            outcomes rather than AI hype.
           </p>
         </div>
         <div className={styles.imgContainer}>

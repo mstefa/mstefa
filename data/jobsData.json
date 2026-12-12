@@ -2,27 +2,30 @@
   {
     "id": 7,
     "company": "Mercado Libre",
-    "title": "Software Engineer",
+    "title": "Senior Software Engineer — AI Agents & MCP Infrastructure",
     "companyWebSite": "https://mercadolibre.com",
     "timeRange": "01-2026 -> Present",
     "showOnCv": true,
     "showOnWeb": true,
-    "shortDescription": "Software Engineer developing user-centric GenAI agents and MCP infrastructure.",
+    "shortDescription": "Senior Software Engineer — AI Agents & MCP Infrastructure at Mercado Libre.",
     "itemsDescriptions": [
       {
-        "description": "Lead a cross-functional team responsible for virtual assistants and GenAI agents in Customer Experience (CX), aligning system architecture and technical strategy to deliver high-quality user experiences."
+        "description": "High-Volume Assistant Migration: Led the technical integration of an affiliate support assistant (~250,000 monthly conversations) into the shared Skills/Maxwell AI platform, implementing five Go backend endpoints and achieving full regional rollout across Desktop, Android, and iOS."
       },
       {
-        "description": "Design and develop autonomous AI agents utilizing GenAI tools to solve user problems and automate critical workflows, publishing them as reusable skills in the internal marketplace."
+        "description": "MCP Server & Core Integrations: Built and evolved production Model Context Protocol (MCP) servers in Go (Publications MCP, Transactional Buyer MCP, VIS MCP), replacing legacy intermediaries with direct core-service integrations, seller listing diagnostics, competitive-pricing verdicts, and moderation reviews."
       },
       {
-        "description": "Build resilient Model Context Protocol (MCP) servers in Go to power user-facing agent solutions and enhance automated problem resolution."
+        "description": "Self-Service Workflow Automation: Engineered consent-based post-purchase delivery confirmation, electronic XML invoice submission across frontend/backend stacks, and automated pre-invoice payment guidance for logistics drivers."
       },
       {
-        "description": "Develop robust backend infrastructure using Go, applying Clean Architecture and SOLID principles with a focus on observability, SRE practices, and GraphQL/REST API integration."
+        "description": "Human-Support Escalation & Reliability: Migrated and stabilized human-support handoff across contact-center services, resolving claim-ID propagation bugs, phone loops, and platform-level LLM attachment corruption."
       },
       {
-        "description": "Develop LLM agents for CX, integrating data sources with a prompt-first approach to enable autonomous assistance, helping users troubleshoot and resolve issues efficiently."
+        "description": "Conversational Evaluation & Observability: Built a batch-testing marketplace plugin for multi-turn conversation evaluation, instrumented support funnel telemetry, and added release-level traceability across MCP tool calls."
+      },
+      {
+        "description": "Platform Maintainability & Governance: Versioned client configuration in Go and established explicit ownership across 174 business rules (442 files), standardizing business vs. technical error contracts across 26 scopes."
       }
     ],
     "usedSkills": [
@@ -40,6 +43,9 @@
       },
       {
         "name": "Clean Architecture"
+      },
+      {
+        "name": "Observability"
       }
     ]
   },
