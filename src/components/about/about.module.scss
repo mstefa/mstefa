@@ -1,6 +1,6 @@
 .aboutSection {
   min-height: 25rem;
-  margin: 1rem auto;
+  margin: 0 auto;
   text-align: left;
   max-width: var(--maxWidth);
   display: flex;
@@ -63,12 +63,11 @@
     align-content: center;
 
     img {
-      width: 19rem;
-      height: 19rem;
+      width: 18.5rem;
+      height: 18.5rem;
       object-fit: cover;
-      border-radius: 0.5rem;
-      border: 1px solid rgba(224, 122, 95, 0.28);
-      box-shadow: 6px 6px 0px var(--bg-surface);
+      border-radius: 0.4rem;
+      border: 1px solid var(--border-subtle);
     }
 
     button,

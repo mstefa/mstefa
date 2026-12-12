@@ -1,76 +1,69 @@
 .servicesSection {
   max-width: var(--maxWidth);
-  margin: 5rem auto;
+  margin: 0 auto;
   display: flex;
   flex-direction: column;
 }
 
-.grid {
+.list {
+  list-style: none;
+  margin: 0.5rem 0 0 0;
+  padding: 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.row {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
-  margin-top: 1.75rem;
-
-  @media (max-width: 960px) {
-    grid-template-columns: 1fr;
-    gap: 1.15rem;
-  }
-}
-
-.card {
-  display: flex;
-  flex-direction: column;
-  padding: 1.65rem 1.5rem;
-  background-color: var(--bg-surface);
-  border: 1px solid rgba(224, 122, 95, 0.2);
-  border-radius: 0.5rem;
-  box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.65);
-  transition: border-color 0.25s ease, transform 0.25s ease,
-    box-shadow 0.25s ease;
+  grid-template-columns: 3.5rem minmax(0, 1.05fr) minmax(0, 1.55fr);
+  gap: 1.5rem 2rem;
+  align-items: baseline;
+  padding: 2rem 0.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 
   &:hover {
-    border-color: var(--accent-primary);
-    transform: translateY(-3px);
-    box-shadow: 0 16px 34px -18px rgba(224, 122, 95, 0.22);
+    background-color: rgba(255, 255, 255, 0.015);
+
+    .rowCode {
+      color: var(--accent-primary);
+    }
   }
 }
 
-.cardHeader {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  margin-bottom: 1rem;
-}
-
-.cardCode {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+.rowCode {
+  font-family: var(--font-code);
   font-size: 0.85rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  color: var(--accent-secondary);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--fg-secondary);
+  transition: color 0.2s ease;
 }
 
-.cardAccent {
-  flex: 1;
-  height: 1px;
-  background: linear-gradient(
-    90deg,
-    rgba(224, 122, 95, 0.5) 0%,
-    rgba(242, 204, 143, 0.08) 100%
-  );
-}
-
-.cardTitle {
-  margin: 0 0 0.85rem 0;
+.rowTitle {
+  margin: 0;
+  font-family: var(--font-display);
   font-size: 1.2rem;
   font-weight: 600;
   line-height: 1.35;
+  letter-spacing: -0.01em;
   color: var(--fg-default);
 }
 
-.cardDescription {
+.rowDescription {
   margin: 0;
   font-size: 0.98rem;
   line-height: 1.65;
   color: var(--fg-secondary);
+}
+
+@media (max-width: 850px) {
+  .row {
+    grid-template-columns: 1fr;
+    gap: 0.45rem;
+    padding: 1.5rem 0;
+  }
+
+  .rowTitle {
+    font-size: 1.12rem;
+  }
 }

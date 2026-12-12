@@ -1,6 +1,6 @@
 .contact {
   min-height: 10rem;
-  margin: 5rem auto;
+  margin: 0 auto;
   max-width: var(--maxWidth);
 
   .contactContainer {
@@ -9,9 +9,9 @@
     margin: 1.5rem auto;
     color: var(--fg-secondary);
     padding: 2.5rem 3rem;
-    background-color: color-mix(in srgb, var(--bg-surface) 60%, transparent);
-    border: 1px solid rgba(255, 255, 255, 0.04);
-    border-radius: 0.75rem;
+    background-color: color-mix(in srgb, var(--bg-surface) 55%, transparent);
+    border: 1px solid var(--border-subtle);
+    border-radius: 0.5rem;
 
     p {
       margin: 1.5rem auto;

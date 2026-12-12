@@ -1,8 +1,18 @@
 .projectsContainer {
   max-width: var(--maxWidth);
-  /* min-height: 70vh; */
-  margin: 5rem auto;
+  margin: 0 auto;
   display: flex;
   flex-direction: column;
-  /* background-color: gray; */
+}
+
+.secondaryGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.75rem;
+
+  @media (max-width: 1024px) {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
 }

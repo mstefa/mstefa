@@ -33,18 +33,15 @@ export default function Services() {
   return (
     <section className={styles.servicesSection}>
       <SectionTitle referenceId="services">How I Can Help</SectionTitle>
-      <div className={styles.grid}>
+      <ol className={styles.list}>
         {SERVICES.map((service) => (
-          <article key={service.code} className={styles.card}>
-            <div className={styles.cardHeader}>
-              <span className={styles.cardCode}>{service.code}</span>
-              <span className={styles.cardAccent} aria-hidden="true" />
-            </div>
-            <h3 className={styles.cardTitle}>{service.title}</h3>
-            <p className={styles.cardDescription}>{service.description}</p>
-          </article>
+          <li key={service.code} className={styles.row}>
+            <span className={styles.rowCode}>{service.code}</span>
+            <h3 className={styles.rowTitle}>{service.title}</h3>
+            <p className={styles.rowDescription}>{service.description}</p>
+          </li>
         ))}
-      </div>
+      </ol>
     </section>
   );
 }

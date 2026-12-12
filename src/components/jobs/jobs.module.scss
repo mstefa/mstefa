@@ -1,7 +1,7 @@
 .jobSection {
   max-width: var(--maxWidth);
   min-height: 50vh;
-  margin: 5rem auto;
+  margin: 0 auto;
   flex-direction: column;
 
   h3 {
@@ -165,10 +165,11 @@
 .tabPanel {
   width: 100%;
   height: auto;
-  padding: 12px 20px;
+  padding: 20px 24px;
   background-color: color-mix(in srgb, var(--bg-surface) 60%, transparent);
-  border: 1px solid rgba(255, 255, 255, 0.04);
-  border-radius: 0.5rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.4rem;
+  box-sizing: border-box;
 
   &[hidden] {
     display: none;
@@ -177,7 +178,8 @@
   .timeRange {
     margin-bottom: 20px;
     color: var(--fg-secondary);
-    font-size: var(--fzxs);
+    font-family: var(--font-code);
+    font-size: 0.82rem;
   }
 
   h4 {
@@ -229,13 +231,14 @@
   margin-top: 1.25rem;
 
   li {
-    font-size: var(--fzxs);
-    margin: 0 0.2rem;
+    font-family: var(--font-code);
+    font-size: 0.78rem;
+    margin: 0 0.15rem;
     color: var(--fg-default);
     background-color: var(--bg-default);
-    padding: 0.2rem 0.55rem;
+    padding: 0.22rem 0.55rem;
     border-radius: 0.25rem;
-    border: 1px solid rgba(242, 204, 143, 0.2);
+    border: 1px solid var(--border-subtle);
   }
 
   li::before {

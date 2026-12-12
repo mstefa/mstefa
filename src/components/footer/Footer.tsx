@@ -1,10 +1,9 @@
-import styles from './footer.module.scss'
- 
-export function  Footer (){
-  
+import styles from "./footer.module.scss";
+
+export function Footer() {
   return (
     <footer className={styles.footer}>
-      <p>Designed &amp; Built by Matías Stefanutti</p>
+      <p>Matías Stefanutti · Built with Next.js &amp; TypeScript</p>
     </footer>
   );
 }

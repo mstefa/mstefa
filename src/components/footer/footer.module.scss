@@ -1,23 +1,21 @@
 .footer {
-  font-size: 0.85rem;
+  max-width: var(--maxWidth);
+  width: 82vw;
+  margin: 2rem auto 0 auto;
+  padding: 2rem 0 2.5rem 0;
+  border-top: 1px solid var(--border-subtle);
   text-align: center;
-  vertical-align: middle;
-  min-height: 3rem;
-  margin-bottom: 1rem;
   color: var(--fg-secondary);
 
   p {
-    font-size: 0.9rem;
-    color: var(--fg-default);
-    margin-bottom: 0.25rem;
+    margin: 0;
+    font-family: var(--font-code);
+    font-size: 0.8rem;
+    letter-spacing: 0.02em;
+    color: var(--fg-secondary);
   }
 
-  a {
-    color: var(--accent-primary);
-    transition: color 0.25s ease;
-
-    &:hover {
-      color: var(--accent-secondary);
-    }
+  @media (max-width: 850px) {
+    width: 90vw;
   }
 }
