@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <pattern id="grid-2" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1C1E24" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow-copper-2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#E07A5F"/>
+    </marker>
+    <marker id="arrow-amber-2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F2CC8F"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" fill="#121316"/>
+  <rect width="800" height="450" fill="url(#grid-2)"/>
+  <line x1="36" y1="36" x2="764" y2="36" stroke="#2A2D36" stroke-width="1"/>
+  <circle cx="44" cy="24" r="3.5" fill="#F2CC8F"/>
+  <text x="56" y="28" fill="#8E929F" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.5">SYS.02 // LLM EVALUATION &amp; TELEMETRY PIPELINE</text>
+  <text x="764" y="28" fill="#E07A5F" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" text-anchor="end" letter-spacing="1">MULTI-TURN EVAL · OBSERVABILITY</text>
+  <path d="M 24 24 L 24 14 L 34 14 M 776 24 L 776 14 L 766 14 M 24 426 L 24 436 L 34 436 M 776 426 L 776 436 L 766 436" fill="none" stroke="#F2CC8F" stroke-width="1.5" opacity="0.6"/>
+  <text x="48" y="74" fill="#E07A5F" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.2">PRE-RELEASE // DETERMINISTIC MULTI-TURN REPLAY</text>
+  <g transform="translate(48, 88)">
+    <rect x="0" y="0" width="150" height="106" rx="6" fill="#1C1E24" stroke="#2E323D" stroke-width="1.2"/>
+    <text x="14" y="24" fill="#8E929F" font-family="ui-monospace, monospace" font-size="9.5">INPUT DATASET</text>
+    <text x="14" y="45" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="600">CSV Test Suites</text>
+    <text x="14" y="65" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="10">· Single &amp; Multi-turn</text>
+    <text x="14" y="81" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="10">· Edge-case Fixtures</text>
+    <text x="14" y="97" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="10">· Auth / Guest Cohorts</text>
+  </g>
+  <line x1="198" y1="141" x2="246" y2="141" stroke="#E07A5F" stroke-width="1.6" marker-end="url(#arrow-copper-2)"/>
+  <g transform="translate(254, 88)">
+    <rect x="0" y="0" width="176" height="106" rx="6" fill="#1C1E24" stroke="#E07A5F" stroke-width="1.5"/>
+    <text x="14" y="24" fill="#E07A5F" font-family="ui-monospace, monospace" font-size="9.5">EXECUTION ENGINE</text>
+    <text x="14" y="45" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Batch Eval Plugin</text>
+    <text x="14" y="65" fill="#D1D5DB" font-family="ui-monospace, monospace" font-size="10">· Conversation Replay</text>
+    <text x="14" y="81" fill="#D1D5DB" font-family="ui-monospace, monospace" font-size="10">· Tool-Call Assertions</text>
+    <text x="14" y="97" fill="#D1D5DB" font-family="ui-monospace, monospace" font-size="10">· Regression Diffing</text>
+  </g>
+  <line x1="430" y1="141" x2="478" y2="141" stroke="#E07A5F" stroke-width="1.6" marker-end="url(#arrow-copper-2)"/>
+  <g transform="translate(486, 88)">
+    <rect x="0" y="0" width="266" height="106" rx="6" fill="#1C1E24" stroke="#2E323D" stroke-width="1.2"/>
+    <text x="14" y="24" fill="#F2CC8F" font-family="ui-monospace, monospace" font-size="9.5">RUNTIME &amp; MCP TRACE</text>
+    <text x="14" y="45" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Agent + MCP Tool Execution</text>
+    <rect x="14" y="60" width="112" height="32" rx="4" fill="#121316" stroke="#2E323D"/>
+    <text x="70" y="80" fill="#F2CC8F" font-family="ui-monospace, monospace" font-size="10" text-anchor="middle">Routing Check ✓</text>
+    <rect x="138" y="60" width="114" height="32" rx="4" fill="#121316" stroke="#2E323D"/>
+    <text x="195" y="80" fill="#E07A5F" font-family="ui-monospace, monospace" font-size="10" text-anchor="middle">Payload Bounds ✓</text>
+  </g>
+  <line x1="48" y1="224" x2="752" y2="224" stroke="#2A2D36" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="48" y="252" fill="#F2CC8F" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.2">PRODUCTION // FUNNEL TELEMETRY &amp; RELEASE ATTRIBUTION</text>
+  <g transform="translate(48, 266)">
+    <rect x="0" y="0" width="440" height="122" rx="6" fill="#1C1E24" stroke="#2E323D" stroke-width="1.2"/>
+    <text x="16" y="24" fill="#F2CC8F" font-family="ui-monospace, monospace" font-size="10">INSTRUMENTED SUPPORT FUNNEL + MCP RELEASE METADATA</text>
+    <rect x="16" y="40" width="92" height="64" rx="4" fill="#121316" stroke="#2E323D"/>
+    <text x="62" y="63" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11" font-weight="600" text-anchor="middle">1. Intent &amp;</text>
+    <text x="62" y="78" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Tool Call</text>
+    <text x="62" y="94" fill="#E07A5F" font-family="ui-monospace, monospace" font-size="8.5" text-anchor="middle">release_id</text>
+    <rect x="121" y="40" width="92" height="64" rx="4" fill="#121316" stroke="#2E323D"/>
+    <text x="167" y="63" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11" font-weight="600" text-anchor="middle">2. Selector</text>
+    <text x="167" y="78" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Display</text>
+    <text x="167" y="94" fill="#8E929F" font-family="ui-monospace, monospace" font-size="8.5" text-anchor="middle">funnel_evt_1</text>
+    <rect x="226" y="40" width="92" height="64" rx="4" fill="#121316" stroke="#2E323D"/>
+    <text x="272" y="63" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11" font-weight="600" text-anchor="middle">3. Channel</text>
+    <text x="272" y="78" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Handoff</text>
+    <text x="272" y="94" fill="#8E929F" font-family="ui-monospace, monospace" font-size="8.5" text-anchor="middle">funnel_evt_2</text>
+    <rect x="331" y="40" width="93" height="64" rx="4" fill="#121316" stroke="#F2CC8F" stroke-width="1"/>
+    <text x="377" y="63" fill="#F2CC8F" font-family="system-ui, sans-serif" font-size="11" font-weight="600" text-anchor="middle">4. True</text>
+    <text x="377" y="78" fill="#F2CC8F" font-family="system-ui, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Resolution</text>
+    <text x="377" y="94" fill="#8E929F" font-family="ui-monospace, monospace" font-size="8.5" text-anchor="middle">verified_outcome</text>
+  </g>
+  <line x1="488" y1="327" x2="532" y2="327" stroke="#F2CC8F" stroke-width="1.6" marker-end="url(#arrow-amber-2)"/>
+  <g transform="translate(540, 266)">
+    <rect x="0" y="0" width="212" height="122" rx="6" fill="#1C1E24" stroke="#F2CC8F" stroke-width="1.3"/>
+    <text x="14" y="24" fill="#F2CC8F" font-family="ui-monospace, monospace" font-size="9.5">QUALITY INTELLIGENCE</text>
+    <text x="14" y="45" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Observability &amp; Audit</text>
+    <text x="14" y="66" fill="#D1D5DB" font-family="ui-monospace, monospace" font-size="10">· Cohort Failure Mining</text>
+    <text x="14" y="83" fill="#D1D5DB" font-family="ui-monospace, monospace" font-size="10">· False-Deflection Detection</text>
+    <text x="14" y="100" fill="#D1D5DB" font-family="ui-monospace, monospace" font-size="10">· p95 Latency Diagnostics</text>
+  </g>
+  <line x1="36" y1="414" x2="764" y2="414" stroke="#2A2D36" stroke-width="1"/>
+  <text x="44" y="430" fill="#8E929F" font-family="ui-monospace, monospace" font-size="10">VERIFICATION: AUTOMATED REPLAY + PRODUCTION TELEMETRY</text>
+  <text x="756" y="430" fill="#F2CC8F" font-family="ui-monospace, monospace" font-size="10" text-anchor="end">ZERO BLIND SPOTS</text>
+</svg>

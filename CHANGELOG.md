@@ -7,6 +7,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Added
+- Added B2B Services section (`src/components/services/Services.tsx`, `src/components/services/services.module.scss`) between About and Work on the Home page, plus a `Services` navigation link in `NavBar.tsx`.
+- Added 4 Avionics & Copper architecture SVG covers under `public/images/projects/`: `case-study-mcp-platform.svg`, `case-study-llm-eval.svg`, `case-study-process-automation.svg`, and `pokeapp-cover.svg`.
 - Created interactive `LogoHexM` SVG isotype component (`src/components/logo/LogoHexM.tsx`, `src/components/logo/logoHexM.module.scss`) featuring an open-base hexagon, 3 internal vertical bars forming an "M", and an afterburner hover animation (`thrustPulse` / `corePulse`).
 - Added SVG favicon (`public/favicon.svg`) with the new Hexagon M mark.
 - Added changelog update requirement prior to commits in `agents.md`.
@@ -15,6 +17,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 
 ### Changed
+- **Professional Branding, Experience & Case Studies Standardization**:
+  - Standardized headline/title across Hero (`Presentation.tsx`), metadata (`layout.tsx`), and `personalData.json` to `"Senior Software Engineer — AI Agents, MCP Infrastructure & Process Automation"`, and updated Hero tagline and About Me copy (`About.tsx`).
+  - Updated Mercado Libre experience (`01-2026 -> Present`) in `data/jobsData.json` with the new role title, 6 impact bullets, and tags (`Go`, `MCP`, `AI Agents`, `Generative AI`, `Clean Architecture`, `Observability`).
+  - Updated `/cv` summary in `src/app/cv/page.tsx`.
+  - Replaced legacy projects (`Sneakers shop`, `Movies App`, `Weather App`) in `data/projectsData.json` with 3 technical case studies plus PokeApp (retaining its live demo and GitHub links), extended `src/domain/Project.ts` with optional `subtitle`, and updated `MainProject.tsx` / `mainProject.module.scss` to render 16:9 `object-cover` SVG covers without clipping.
 - **Avionics & Copper Redesign (`Look & Feel`)**:
   - Updated global CSS custom properties in `src/app/globals.css` to the `Avionics & Copper` color palette (`#121316` background, `#1C1E24` surface, `#F3F4F6` primary text, `#9CA3AF` secondary text, `#E07A5F` aeronautical copper primary accent, and `#F2CC8F` technical amber secondary accent).
   - Updated Hero section (`src/components/presentation/Presentation.tsx`, `src/components/presentation/presentation.module.scss`) with the new professional title (`"Senior Software Engineer — AI Agents & Process Automation"`), copper/amber visual hierarchy, and updated lead statement highlighting scalable backend architecture, MCP servers, and process automation.

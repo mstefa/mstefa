@@ -1,64 +1,104 @@
 .mainProject {
-  position: relative;
-  margin: 4rem 0 0 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: center;
+  margin-top: 2.5rem;
+  padding: 1.5rem;
+  background-color: color-mix(in srgb, var(--bg-surface) 72%, transparent);
+  border: 1px solid rgba(224, 122, 95, 0.18);
+  border-radius: 0.65rem;
+  box-shadow: 0 12px 32px -18px rgba(0, 0, 0, 0.65);
+  transition: border-color 0.25s ease, transform 0.25s ease;
 
-  h3 {
-    position: absolute;
-    right: 0;
-    padding-bottom: 0.5rem;
-    border-bottom: 0.1rem solid var(--accent-primary);
-    width: 14rem;
-    font-size: 1.3rem;
-    margin: 1rem 0;
-    color: var(--fg-default);
-  }
-
-  a:hover {
-    color: var(--accent-primary);
-    transition: all 300ms ease;
+  &:hover {
+    border-color: rgba(224, 122, 95, 0.45);
   }
 
   .imgContainer {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 0.5rem;
+    background-color: var(--bg-default);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    a {
+      display: block;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+    }
+
     img {
-      width: 55%;
-      border-radius: 0.5rem;
-      border: 1px solid rgba(255, 255, 255, 0.06);
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
     }
   }
 
   .textContainer {
-    position: absolute;
-    top: 3rem;
-    left: 50%;
-    width: 50%;
-    text-align: right;
-    margin-top: 1rem;
-    padding: 1rem 1.25rem;
-    box-sizing: border-box;
-    background-color: color-mix(in srgb, var(--bg-surface) 96%, transparent);
-    border: 1px solid rgba(224, 122, 95, 0.18);
-    border-radius: 0.5rem;
-    box-shadow: 0 10px 30px -15px rgba(0, 0, 0, 0.6);
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    text-align: left;
     color: var(--fg-default);
+  }
 
-    p {
-      font-weight: 400;
-      color: var(--fg-secondary);
-      line-height: 1.55;
+  .header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+
+    a:hover h3 {
+      color: var(--accent-primary);
+    }
+
+    h3 {
+      margin: 0;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid rgba(224, 122, 95, 0.45);
+      font-size: 1.35rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--fg-default);
+      transition: color 0.25s ease;
     }
   }
 
-  ul {
+  .subtitle {
+    margin: 0.2rem 0 0 0;
+    font-size: 0.95rem;
+    font-weight: 500;
+    line-height: 1.45;
+    color: var(--accent-secondary);
+  }
+
+  .description {
+    margin: 0;
+    font-size: 0.97rem;
+    font-weight: 400;
+    color: var(--fg-secondary);
+    line-height: 1.6;
+  }
+
+  .tags {
     display: flex;
     flex-wrap: wrap;
-    justify-content: flex-end;
+    justify-content: flex-start;
     list-style: none;
-    gap: 0.35rem;
+    padding: 0;
+    margin: 0.25rem 0 0 0;
+    gap: 0.45rem;
 
     li {
-      font-size: 0.85rem;
-      margin: 0 0.2rem;
+      font-size: 0.82rem;
       color: var(--fg-default);
+      background-color: var(--bg-default);
+      padding: 0.22rem 0.6rem;
+      border-radius: 0.25rem;
+      border: 1px solid rgba(242, 204, 143, 0.22);
     }
 
     li::before {
@@ -67,50 +107,37 @@
     }
   }
 
-  a {
-    color: var(--fg-default);
-    font-weight: 400;
-    margin: 0 0.4rem;
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 0.25rem;
 
-    :hover {
-      color: var(--accent-primary);
-      transition: all 300ms ease;
+    a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--fg-default);
+      transition: color 0.25s ease;
+
+      i {
+        display: inline-flex;
+        align-items: center;
+      }
+
+      &:hover {
+        color: var(--accent-primary);
+      }
     }
   }
 
-  @media (max-width: 850px) {
-    margin: 1.5rem 0.5rem;
-    position: static;
-    width: 80vw;
-
-    h3 {
-      position: static;
-    }
-
-    .imgContainer {
-      width: 100%;
-
-      img {
-        width: 100%;
-      }
-    }
-
-    .textContainer {
-      position: static;
-      width: 100%;
-      margin-top: 0.5rem;
-      box-shadow: none;
-      padding: 0.85rem 1rem;
-
-      p {
-        margin-top: 0.1rem;
-        padding: 0.5rem 0;
-      }
-
-      div {
-        display: flex;
-        flex-direction: row-reverse;
-      }
-    }
+  @media (max-width: 900px) {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    padding: 1.15rem;
+    margin-top: 1.75rem;
   }
 }

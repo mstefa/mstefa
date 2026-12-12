@@ -43,17 +43,15 @@ export default function CvPage() {
 
         <section className={styles.section}>
           <p className={styles.mainDescription}>
-            As a Software Engineer, I prioritize creating robust and valuable
-            software, specializing in the development of scalable systems and AI
-            agents. I have experience leading high-performance teams developing
-            full-stack web applications and building projects with NodeJS,
-            TypeScript, Go, Java, and React. I am committed to continual growth
-            and embrace best practices such as TDD, CI/CD, Hexagonal
-            architecture, and Agile methodologies. By actively leveraging
-            AI-driven development tools to optimize my workflow, and integrating
-            cutting-edge technologies like Generative AI, I thrive on challenges
-            and am dedicated to fostering an environment of innovation and
-            excellence.
+            Senior Software Engineer specializing in AI agents, Model Context
+            Protocol (MCP) infrastructure, and scalable backend systems in Go,
+            TypeScript, and Node.js. Experienced in designing production
+            conversational platforms handling hundreds of thousands of monthly
+            interactions, automating complex B2B and post-purchase workflows,
+            and building multi-turn evaluation pipelines. Combines a pragmatic
+            Clean/Hexagonal Architecture mindset with an Aeronautical
+            Engineering background (Siemens, Airbus) focused on reliability,
+            observability, and measurable business outcomes.
           </p>
         </section>
 
