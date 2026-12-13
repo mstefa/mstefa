@@ -40,7 +40,7 @@
     align-items: center;
     padding: 0;
     list-style-type: none;
-    margin: 0 2.5rem 0 0;
+    margin: 0;
     font-size: 1rem;
     font-weight: 500;
 
@@ -76,6 +76,20 @@
   }
 }
 
+.navActions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-right: 2rem;
+}
+
+.languageControl {
+  display: flex;
+  align-items: center;
+  animation-duration: var(--animationTime);
+  animation-name: fade;
+}
+
 .hamburger {
   border: 0;
   height: 40px;
@@ -83,10 +97,6 @@
   padding: 0.5rem;
   cursor: pointer;
   transition: color 0.25s ease, background-color 0.2s ease-in-out;
-  position: absolute;
-  top: 50%;
-  right: 25px;
-  transform: translateY(-50%);
   display: none;
   background-color: transparent;
   color: var(--fg-default);
@@ -112,14 +122,18 @@
 }
 
 @media (max-width: 850px) {
+  .navActions {
+    gap: 0.75rem;
+    margin-right: 1rem;
+  }
+
   .navigationMenu {
     background-color: color-mix(in srgb, var(--bg-surface) 95%, transparent);
-    width: 65%;
-    max-width: 20rem;
+    width: auto;
 
     ul {
       position: absolute;
-      top: 52px;
+      top: 56px;
       right: 1rem;
       flex-direction: column;
       align-items: flex-start;

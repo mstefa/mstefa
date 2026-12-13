@@ -1,0 +1,81 @@
+{
+  "_comment": "Casos de estudio y proyectos en producción (ES). MAIN: mostrado en la sección principal. SHOW: si es false no se renderiza.",
+  "projects": [
+    {
+      "id": "case-study-mcp-platform",
+      "name": "Flota de Servidores MCP y Plataforma Modular de IA",
+      "subtitle": "Contratos tipados en Go y reglas versionadas para asistentes de soporte de alto volumen.",
+      "description": "Construí un conjunto de servidores Model Context Protocol (MCP) en Go y una arquitectura modular de Skills que impulsa asistentes de soporte al cliente en toda Latinoamérica. Reemplacé el parseo frágil de texto y la deriva de configuración en runtime por contratos tipados, llamadas agrupadas a APIs core y reglas de negocio versionadas.",
+      "technologies": [
+        "Go",
+        "MCP",
+        "Clean Architecture",
+        "REST / GraphQL",
+        "Observability"
+      ],
+      "img": "/images/projects/case-study-mcp-platform.svg",
+      "repository": "",
+      "page": "",
+      "year": 2026,
+      "main": true,
+      "show": true
+    },
+    {
+      "id": "case-study-llm-eval",
+      "name": "Evaluación Multi-Turno de LLMs y Telemetría",
+      "subtitle": "Reproducción de conversaciones desde CSV, instrumentación de embudos y atribución por release.",
+      "description": "Desarrollé un plugin CLI/marketplace para reproducir conversaciones simples y multi-turno desde suites de prueba en CSV, junto con métricas de embudo y atribución de release en llamadas a herramientas MCP. Lo usamos para detectar falsos desvíos y rastrear picos de latencia en producción.",
+      "technologies": [
+        "Go",
+        "TypeScript",
+        "LLM Evaluation",
+        "BigQuery",
+        "Structured Logging"
+      ],
+      "img": "/images/projects/case-study-llm-eval.svg",
+      "repository": "",
+      "page": "",
+      "year": 2026,
+      "main": true,
+      "show": true
+    },
+    {
+      "id": "case-study-process-automation",
+      "name": "Facturación Automatizada, Pagos y Flujos Post-Compra",
+      "subtitle": "Integraciones directas entre interfaces de soporte, facturación fiscal XML y APIs de cobro.",
+      "description": "Conecté interfaces conversacionales y formularios web directamente con APIs de facturación, comprobantes fiscales (XML) y logística, transformando tickets manuales y consultas de back-office en flujos de autogestión con derivación limpia a agentes humanos cuando corresponde.",
+      "technologies": [
+        "Go",
+        "Node.js",
+        "TypeScript",
+        "API Integration",
+        "Workflow Automation"
+      ],
+      "img": "/images/projects/case-study-process-automation.svg",
+      "repository": "",
+      "page": "",
+      "year": 2026,
+      "main": true,
+      "show": true
+    },
+    {
+      "id": "pokeapp",
+      "name": "PokeApp — Pokédex Full-Stack y Explorador de API",
+      "subtitle": "Base de datos interactiva full-stack y API REST creada para fans de Pokémon.",
+      "description": "Aplicación web end-to-end con una API REST propia en Node.js/Express, persistencia en PostgreSQL/Sequelize y un cliente responsivo en React/Redux con filtrado dinámico, ordenamiento y creación de criaturas personalizadas. Mantenida activa en producción.",
+      "technologies": [
+        "React",
+        "Redux",
+        "Node.js",
+        "Express",
+        "PostgreSQL"
+      ],
+      "img": "./images/pokemon.gif",
+      "repository": "https://github.com/mstefa/PokeApp",
+      "page": "https://pokeapp-client.mstefanutti24-cf.workers.dev/",
+      "year": 2021,
+      "main": true,
+      "show": true
+    }
+  ]
+}

@@ -3,9 +3,12 @@ import React, { useEffect } from "react";
 import styles from "./navBar.module.scss";
 import { Icon } from "../icon/Icon";
 import { LogoHexM } from "../logo/LogoHexM";
+import { LanguageSwitch } from "../languageSwitch/LanguageSwitch";
+import { useLocale } from "../i18n/LocaleProvider";
 import Link from "next/link";
 
 export default function NavBar() {
+  const { t } = useLocale();
   const [hideNavBar, setHideNavBar] = React.useState(false);
   const [isNavExpanded, setIsNavExpanded] = React.useState(false);
 
@@ -27,49 +30,68 @@ export default function NavBar() {
     return () => window.removeEventListener("scroll", hideAndShowNavBar, true);
   }, []);
 
+  const closeMenu = () => setIsNavExpanded(false);
+
   return (
     <nav className={hideNavBar ? styles.navBarHidden : styles.navBar}>
       <div className={styles.logoDiv}>
-        <Link href="/" aria-label="Matías Stefanutti Home">
+        <Link href="/" aria-label={t.nav.homeAriaLabel}>
           <LogoHexM size={44} className={styles.logo} />
         </Link>
       </div>
 
-      <div
-        className={
-          isNavExpanded
-            ? styles.navigationMenuExpanded
-            : styles.navigationMenuHiden
-        }
-      >
-        <ul>
-          <li>
-            <Link href="/#about">About me</Link>
-          </li>
-          <li>
-            <Link href="/#services">Services</Link>
-          </li>
-          <li>
-            <Link href="/#jobs">Work</Link>
-          </li>
-          <li>
-            <Link href="/#projects">Projects</Link>
-          </li>
-          <li>
-            <Link href="/#contact">Contact</Link>
-          </li>
-        </ul>
-      </div>
+      <div className={styles.navActions}>
+        <div
+          className={
+            isNavExpanded
+              ? styles.navigationMenuExpanded
+              : styles.navigationMenuHiden
+          }
+        >
+          <ul>
+            <li>
+              <Link href="/#about" onClick={closeMenu}>
+                {t.nav.about}
+              </Link>
+            </li>
+            <li>
+              <Link href="/#services" onClick={closeMenu}>
+                {t.nav.services}
+              </Link>
+            </li>
+            <li>
+              <Link href="/#jobs" onClick={closeMenu}>
+                {t.nav.work}
+              </Link>
+            </li>
+            <li>
+              <Link href="/#projects" onClick={closeMenu}>
+                {t.nav.projects}
+              </Link>
+            </li>
+            <li>
+              <Link href="/#contact" onClick={closeMenu}>
+                {t.nav.contact}
+              </Link>
+            </li>
+          </ul>
+        </div>
 
-      <button
-        className={styles.hamburger}
-        aria-label="Toggle navigation menu"
-        onClick={() => {
-          setIsNavExpanded(!isNavExpanded);
-        }}
-      >
-        <Icon size="large" icon="menu"></Icon>
-      </button>
+        <div className={styles.languageControl}>
+          <LanguageSwitch onSelect={closeMenu} />
+        </div>
+
+        <button
+          type="button"
+          className={styles.hamburger}
+          aria-label={t.nav.toggleMenuAriaLabel}
+          onClick={() => {
+            setIsNavExpanded(!isNavExpanded);
+          }}
+        >
+          <Icon size="large" icon="menu"></Icon>
+        </button>
+      </div>
     </nav>
   );
 }
