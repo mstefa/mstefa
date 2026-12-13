@@ -7,12 +7,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Added
+- Added `.nvmrc` pinning Node.js `26` (Active LTS).
+- Added `"engines": { "node": ">=26.0.0" }` to `package.json`.
 - Added changelog update requirement prior to commits in `agents.md`.
 - Initialized `CHANGELOG.md`.
 - Added agent skill configuration and lockfile (`.agents/`, `skills-lock.json`).
 
 
 ### Changed
+- **Node.js 26 LTS Upgrade & Agent Documentation**:
+  - Updated GitHub Pages workflow (`.github/workflows/nextjs.yml`) to read Node version from `.nvmrc` (`node-version-file: ".nvmrc"`).
+  - Upgraded `@types/node` from `25.5.0` to `26.6.12` in `package.json` and `pnpm-lock.yaml`.
+  - Updated `agents.md` for Node.js `v26.x` / `nvm use`, aligned directory structure (`src/resources/`, removed nonexistent `src/application/`), and committed Next.js 16 managed agent rule/upgrade blocks.
 - **Security & Vulnerability Fixes**:
   - Configured dependency overrides in `pnpm-workspace.yaml` to remediate security advisories reported in GitHub Dependabot and `pnpm audit`:
     - Updated `css-what` to `>=8.1.0` (resolved to `8.1.0`) to fix 3 CSS selector parsing/serialization advisories (GHSA-4x64-245j-54h4 / Dependabot #178, GHSA-2xp8-p559-r942 / Dependabot #177, GHSA-9j36-46c5-8qff / Dependabot #176).
