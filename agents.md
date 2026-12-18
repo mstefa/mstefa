@@ -4,7 +4,7 @@ Welcome! This file provides essential information about the repository structure
 
 ## Technology Stack & Environment
 
-* **Node.js**: `v22.x` (managed via NVM, which is lazy-loaded in the user's shell profile). Sourcing `~/.nvm/nvm.sh` is required to access `node`, `pnpm`, or `npm` in non-interactive sessions.
+* **Node.js**: `v26.x` (pinned in `.nvmrc`, managed via NVM, which is lazy-loaded in the user's shell profile). Sourcing `~/.nvm/nvm.sh` is required to access `node`, `pnpm`, or `npm` in non-interactive sessions.
 * **Package Manager**: **`pnpm`** (do not use `npm` or `yarn`).
 * **Framework**: Next.js 16 (configured for Static Site Generation - SSG).
 * **Styling**: Sass (`.scss`).
@@ -18,10 +18,10 @@ Welcome! This file provides essential information about the repository structure
 The project is structured according to **Clean Architecture** patterns:
 
 * **`src/domain/`**: Pure domain entities and TypeScript types. No dependencies on frameworks or libraries.
-* **`src/application/`**: Services implementing business logic and use cases.
 * **`src/infrastructure/`**: Implementation of adapters (such as reading JSON data from the filesystem).
 * **`src/app/`**: Next.js App Router presentation layer. Note: dynamic routing parameters (`params`) are asynchronous in Next.js 15+ and must be awaited.
 * **`src/components/`**: Decoupled React UI components.
+* **`src/resources/`**: SVG icons and shared visual assets imported by components.
 * **`docs/`**: Holds architecture guidelines, documentation, and implementation plans.
 
 ---
@@ -31,8 +31,8 @@ The project is structured according to **Clean Architecture** patterns:
 Always run these commands with NVM sourced:
 
 ```bash
-# Load NVM (if not present in the subshell PATH)
-export NVM_DIR="$HOME/.nvm" && [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
+# Load NVM and switch to the version in .nvmrc (if not present in the subshell PATH)
+export NVM_DIR="$HOME/.nvm" && [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" && nvm use
 
 # Install dependencies
 pnpm install
