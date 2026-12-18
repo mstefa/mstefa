@@ -55,11 +55,6 @@ export default function NavBar() {
               </Link>
             </li>
             <li>
-              <Link href="/#services" onClick={closeMenu}>
-                {t.nav.services}
-              </Link>
-            </li>
-            <li>
               <Link href="/#jobs" onClick={closeMenu}>
                 {t.nav.work}
               </Link>

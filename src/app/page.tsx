@@ -1,6 +1,5 @@
 import "./globals.css";
 import About from "@/src/components/about/About";
-import Services from "@/src/components/services/Services";
 import Presentation from "@/src/components/presentation/Presentation";
 import NavBar from "@/src/components/navBar/NavBar";
 import SocialMedia from "@/src/components/socialmedia/SocialMedia";
@@ -17,7 +16,6 @@ export default function Home() {
         <NavBar />
         <Presentation />
         <About />
-        <Services />
         <Jobs />
         <Projects />
         <Contact />
