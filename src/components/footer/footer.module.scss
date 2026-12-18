@@ -12,6 +12,12 @@
     margin-bottom: 0.25rem;
   }
 
+  .languageControl {
+    margin-top: 0.65rem;
+    display: flex;
+    justify-content: center;
+  }
+
   a {
     color: var(--accent-primary);
     transition: color 0.25s ease;

@@ -7,6 +7,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Added
+- Added English/Spanish (`en` / `es`) internationalization for the portfolio home page with automatic browser locale detection (`navigator.languages` / `navigator.language`) and a manual `EN | ES` switch persisted in `localStorage` (`/cv` remains English-only):
+  - Domain locale model and resolution logic (`src/domain/Locale.ts`, `src/domain/Locale.test.ts`).
+  - Typed EN/ES UI dictionaries (`src/infrastructure/i18n/`) and Spanish job/project datasets (`data/jobsData.es.json`, `data/projectsData.es.json`), with locale-aware `JobRepository` and `ProjectRepository` (`src/infrastructure/i18n/i18n.test.ts`).
+  - `LocaleProvider` (`src/components/i18n/LocaleProvider.tsx`) and `LanguageSwitch` (`src/components/languageSwitch/LanguageSwitch.tsx`, `languageSwitch.module.scss`) integrated into `NavBar` and all home page sections.
 - Added B2B Services section (`src/components/services/Services.tsx`, `src/components/services/services.module.scss`) between About and Work on the Home page, plus a `Services` navigation link in `NavBar.tsx`.
 - Added 3 Avionics & Copper architecture SVG covers under `public/images/projects/`: `case-study-mcp-platform.svg`, `case-study-llm-eval.svg`, and `case-study-process-automation.svg`.
 - Created interactive `LogoHexM` SVG isotype component (`src/components/logo/LogoHexM.tsx`, `src/components/logo/logoHexM.module.scss`) featuring an open-base hexagon, 3 internal vertical bars forming an "M", and an afterburner hover animation (`thrustPulse` / `corePulse`).
@@ -19,6 +23,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 
 ### Changed
+- **Language Selector Dropdown & Placement**:
+  - Converted `LanguageSwitch` (`src/components/languageSwitch/LanguageSwitch.tsx`, `languageSwitch.module.scss`) into a compact, extensible dropdown menu driven by `SUPPORTED_LOCALES`, and moved it from `NavBar` (`src/components/navBar/NavBar.tsx`, `navBar.module.scss`) into `Footer` (`src/components/footer/Footer.tsx`, `footer.module.scss`).
+- **About Me Copy Update**:
+  - Updated `about.paragraphs` in `src/infrastructure/i18n/en.ts` and `src/infrastructure/i18n/es.ts` to reflect a product-focused framing, services/integrations work, process automation value, and systems/bottlenecks perspective from Siemens and Airbus projects.
 - **Professional Branding, Experience & Case Studies Standardization**:
   - Standardized headline/title across Hero (`Presentation.tsx`), metadata (`layout.tsx`), and `personalData.json` to `"Senior Software Engineer — AI Agents & Process Automation"`, and rewrote Hero tagline, About Me (`About.tsx`), Services (`Services.tsx`), Mercado Libre bullets (`data/jobsData.json`), `/cv` summary (`src/app/cv/page.tsx`), case study copy (`data/projectsData.json`), and SVG footer labels in a direct engineering tone.
   - Updated Mercado Libre experience (`01-2026 -> Present`) in `data/jobsData.json` with the new role title, 6 impact bullets, and tags (`Go`, `MCP`, `AI Agents`, `Generative AI`, `Clean Architecture`, `Observability`).
@@ -71,6 +79,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   - Completed and checked off all checklist items in `docs/todo/04-prune-unused-svg-assets.md`.
 
 ### Removed
+- Removed the Services section (`<Services />`) from `src/app/page.tsx` and its `/#services` navigation link from `src/components/navBar/NavBar.tsx` for now.
+- Removed the hero `lead` subtitle from `src/components/presentation/Presentation.tsx`, `src/infrastructure/i18n/types.ts`, `src/infrastructure/i18n/en.ts`, and `src/infrastructure/i18n/es.ts` (and updated `src/infrastructure/i18n/i18n.test.ts`).
 - Removed third-party inspiration attribution from `Footer` (`src/components/footer/Footer.tsx`).
 - **Unused SVG Assets & Imports**:
   - Removed 13 unreferenced SVG assets from `src/resources/`: `arrow-left.svg`, `arrow-right.svg`, `check.svg`, `chevron-right.svg`, `chevron-up.svg`, `close.svg`, `codely.svg`, `facebook.svg`, `info.svg`, `instagram.svg`, `play.svg`, `tiktok.svg`, and `twitch.svg`.

@@ -3,9 +3,11 @@ import { CSSProperties, useState, useEffect } from "react";
 import styles from "./jobs.module.scss";
 import { getJobs } from "@/src/infrastructure/JobRepository";
 import { SectionTitle } from "../atoms/section-title/SectionTitle";
+import { useLocale } from "../i18n/LocaleProvider";
 
 export default function Jobs() {
-  const jobsData = getJobs();
+  const { locale, t } = useLocale();
+  const jobsData = getJobs(locale);
 
   const [activeTabId, setActiveTabId] = useState(0);
 
@@ -22,12 +24,12 @@ export default function Jobs() {
 
   return (
     <section className={styles.jobSection}>
-      <SectionTitle referenceId="jobs">Where I’ve Worked</SectionTitle>
+      <SectionTitle referenceId="jobs">{t.jobs.title}</SectionTitle>
       <div className={styles.inner} style={tabStyleVars}>
         <div
           className={styles.tabList}
           role="tablist"
-          aria-label="Job tabs"
+          aria-label={t.jobs.tabListAriaLabel}
           style={tabStyleVars}
         >
           {jobsData &&

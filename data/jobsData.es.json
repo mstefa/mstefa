@@ -1,0 +1,235 @@
+[
+  {
+    "id": 7,
+    "company": "Mercado Libre",
+    "title": "Ingeniero de Software Senior — Agentes de IA e Infraestructura MCP",
+    "companyWebSite": "https://mercadolibre.com",
+    "timeRange": "01-2026 -> Actualidad",
+    "showOnCv": true,
+    "showOnWeb": true,
+    "shortDescription": "Ingeniero de Software Senior — Agentes de IA e Infraestructura MCP en Mercado Libre.",
+    "itemsDescriptions": [
+      {
+        "description": "Integré un asistente de soporte para afiliados (~250.000 conversaciones mensuales) en nuestra plataforma compartida de IA, construyendo cinco endpoints backend en Go y desplegándolo en Web, Android e iOS."
+      },
+      {
+        "description": "Construí y mantuve servidores MCP en producción en Go (Publicaciones, Comprador Transaccional, VIS), reemplazando parsers intermedios frágiles por integraciones directas a servicios core para consulta de órdenes, precios competitivos y moderación de publicaciones."
+      },
+      {
+        "description": "Implementé flujos de autogestión para confirmación de entrega post-compra, carga de facturas electrónicas XML en frontend y backend, y consulta automatizada de estado de pagos para repartidores."
+      },
+      {
+        "description": "Migré y estabilicé el escalamiento a agentes humanos entre servicios de contact center, corrigiendo errores de ruteo por ID de reclamo, bucles de confirmación telefónica y un bug de plataforma que corrompía archivos adjuntos en LLMs."
+      },
+      {
+        "description": "Creé un plugin de pruebas por lotes para ejecutar suites de conversación multi-turno desde CSV contra nuestros agentes, instrumenté métricas del embudo de soporte y agregué metadatos de versión de release a las respuestas de herramientas MCP para depurar incidentes más rápido."
+      },
+      {
+        "description": "Migré configuraciones de cliente en tiempo de ejecución a código Go versionado y organicé el ownership de 174 reglas de negocio (442 archivos), estandarizando el manejo de rechazos de negocio y errores técnicos en 26 scopes."
+      }
+    ],
+    "usedSkills": [
+      {
+        "name": "Go"
+      },
+      {
+        "name": "MCP"
+      },
+      {
+        "name": "AI Agents"
+      },
+      {
+        "name": "Generative AI"
+      },
+      {
+        "name": "Clean Architecture"
+      },
+      {
+        "name": "Observability"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "company": "Viaplay Group",
+    "title": "Ingeniero de Software",
+    "companyWebSite": "https://viaplay.com",
+    "timeRange": "06-2024 -> 09-2025",
+    "showOnCv": true,
+    "showOnWeb": true,
+    "shortDescription": "Desarrollador Backend TypeScript creando plataformas de alta calidad",
+    "itemsDescriptions": [
+      {
+        "description": "Desarrollé arquitecturas serverless escalables en AWS Lambda, optimizando eficiencia y rendimiento."
+      },
+      {
+        "description": "Diseñé y mantuve microservicios seguros en TypeScript y Node.js para procesamiento confiable de pagos."
+      },
+      {
+        "description": "Lideré la colaboración multidisciplinaria con producto, diseño y analítica para mejorar flujos de activación de usuarios."
+      },
+      {
+        "description": "Automaticé despliegues mediante Infrastructure as Code (IaC) y mantuve el cumplimiento de PCI DSS para datos de pago."
+      }
+    ],
+    "usedSkills": [
+      {
+        "name": "TypeScript"
+      },
+      {
+        "name": "Node.js"
+      },
+      {
+        "name": "Lambda"
+      },
+      {
+        "name": "AWS"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "company": "InnoIT Consulting",
+    "title": "Desarrollador Backend SSr",
+    "companyWebSite": "https://www.linkedin.com/company/innoit-consulting/",
+    "timeRange": "02-2022 -> 06-2024",
+    "showOnCv": true,
+    "showOnWeb": true,
+    "shortDescription": "Desarrollador Backend TypeScript creando plataformas de alta calidad",
+    "itemsDescriptions": [
+      {
+        "description": "Lideré el desarrollo de un proceso configurador serverless sobre AWS utilizando TypeScript y una base de datos clave-valor."
+      },
+      {
+        "description": "Contribuí al motor global de recomendaciones de productos, reduciendo costos de infraestructura y mejorando la escalabilidad."
+      }
+    ],
+    "usedSkills": [
+      {
+        "name": "TypeScript"
+      },
+      {
+        "name": "Microservices"
+      },
+      {
+        "name": "Microsoft Azure"
+      },
+      {
+        "name": "Microsoft Bot Framework"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "company": "Settle Network",
+    "title": "Desarrollador Backend SSr",
+    "companyWebSite": "https://www.settlenetwork.com/",
+    "timeRange": "02-2022 -> 03-2023",
+    "showOnCv": true,
+    "showOnWeb": true,
+    "shortDescription": "Miembro del equipo backend de un proyecto fintech y cripto",
+    "itemsDescriptions": [
+      {
+        "description": "Construí servicios backend core en JavaScript y TypeScript para una plataforma de billetera fiat y cripto, reduciendo la carga de infraestructura en un entorno startup dinámico."
+      }
+    ],
+    "usedSkills": [
+      {
+        "name": "JavaScript"
+      },
+      {
+        "name": "Microservices"
+      },
+      {
+        "name": "Crypto currencies"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "company": "Mercado Libre",
+    "title": "Analista Ingeniero de Software",
+    "companyWebSite": "https://mercadolibre.com/",
+    "timeRange": "05-2021 -> 02-2022",
+    "showOnCv": true,
+    "showOnWeb": true,
+    "shortDescription": "Parte del equipo CX-IT",
+    "itemsDescriptions": [
+      {
+        "description": "Mantuve canales telefónicos y de mensajería en CRM con Java y migré una aplicación monolítica legacy de chat a microservicios en Go usando Arquitectura Hexagonal."
+      }
+    ],
+    "usedSkills": [
+      {
+        "name": "GoLang"
+      },
+      {
+        "name": "Java"
+      },
+      {
+        "name": "Microservices"
+      },
+      {
+        "name": "Hexagonal Architecture"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "company": "Henry",
+    "title": "Asistente de Enseñanza",
+    "companyWebSite": "https://www.soyhenry.com/",
+    "timeRange": "05-2021 -> 07-2021",
+    "showOnCv": false,
+    "showOnWeb": true,
+    "shortDescription": "Tiempo parcial",
+    "itemsDescriptions": [
+      {
+        "description": "Acompañé a una cohorte de estudiantes en las actividades prácticas asignadas durante el bootcamp."
+      },
+      {
+        "description": "Impulsé su desarrollo profesional continuo y su integración en el proceso de convertirse en desarrolladores."
+      }
+    ],
+    "usedSkills": [
+      {
+        "name": "JavaScript"
+      },
+      {
+        "name": "TypeScript"
+      },
+      {
+        "name": "React"
+      },
+      {
+        "name": "Node"
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "company": "Siemens & Airbus Projects",
+    "title": "Ingeniero Aeronáutico",
+    "companyWebSite": "",
+    "timeRange": "2012 -> 2020",
+    "showOnCv": true,
+    "showOnWeb": true,
+    "shortDescription": "Tiempo completo",
+    "itemsDescriptions": [
+      {
+        "description": "Lideré equipos multidisciplinarios de ingeniería en sedes internacionales, gestionando negociaciones técnicas con clientes y contratistas."
+      }
+    ],
+    "usedSkills": [
+      {
+        "name": "Entorno multicultural"
+      },
+      {
+        "name": "Gestión de proyectos"
+      },
+      {
+        "name": "Liderazgo"
+      }
+    ]
+  }
+]
