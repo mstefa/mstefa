@@ -7,6 +7,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Added
+- Created interactive `LogoHexM` SVG isotype component (`src/components/logo/LogoHexM.tsx`, `src/components/logo/logoHexM.module.scss`) featuring an open-base hexagon, 3 internal vertical bars forming an "M", and an afterburner hover animation (`thrustPulse` / `corePulse`).
+- Added SVG favicon (`public/favicon.svg`) with the new Hexagon M mark.
 - Added `.nvmrc` pinning Node.js `26` (Active LTS).
 - Added `"engines": { "node": ">=26.0.0" }` to `package.json`.
 - Added changelog update requirement prior to commits in `agents.md`.
@@ -15,6 +17,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 
 ### Changed
+- **Avionics & Copper Redesign (`Look & Feel`)**:
+  - Updated global CSS custom properties in `src/app/globals.css` to the `Avionics & Copper` color palette (`#121316` background, `#1C1E24` surface, `#F3F4F6` primary text, `#9CA3AF` secondary text, `#E07A5F` aeronautical copper primary accent, and `#F2CC8F` technical amber secondary accent).
+  - Updated Hero section (`src/components/presentation/Presentation.tsx`, `src/components/presentation/presentation.module.scss`) with the new professional title (`"Senior Software Engineer — AI Agents & Process Automation"`), copper/amber visual hierarchy, and updated lead statement highlighting scalable backend architecture, MCP servers, and process automation.
+  - Updated `data/personalData.json` and `src/app/layout.tsx` metadata with the new role title and description, plus `suppressHydrationWarning` on root document tags.
+  - Replaced airplane icon across `NavBar`, `SectionTitle`, and `src/resources/paper-plane.svg` with the new Hexagon M isotype.
+  - Harmonized section styles across `About`, `Jobs`, `MainProject`, `Contact`, `SocialMedia`, `NavBar`, and `Footer` to use the `Avionics & Copper` surface and accent tokens.
+- **Jobs Tab Selector & Hydration Fixes**:
+  - Removed `assetPrefix: "."` from `next.config.js` and aligned `"dev"` script in `package.json` (`next dev --webpack`) so client hydration chunks load reliably in both dev and static export builds.
+  - Hardened `Jobs` tab selector (`src/components/jobs/Jobs.tsx`, `src/components/jobs/jobs.module.scss`) with inline `--activeTabId` CSS custom properties, explicit hidden panel classes (`.tabPanelHidden`), `pointer-events: none` on `.highlight`, and safe handling for empty `companyWebSite` links.
+  - Fixed HTML phrasing/nesting in `Icon.tsx` (`<span>` wrapper), `SocialMedia.tsx` (`<li>` wrapper for email link), and `About.tsx` (styled `<a>` button).
 - **Node.js 26 LTS Upgrade & Agent Documentation**:
   - Updated GitHub Pages workflow (`.github/workflows/nextjs.yml`) to read Node version from `.nvmrc` (`node-version-file: ".nvmrc"`).
   - Upgraded `@types/node` from `25.5.0` to `26.6.12` in `package.json` and `pnpm-lock.yaml`.
