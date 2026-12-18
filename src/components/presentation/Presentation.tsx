@@ -18,11 +18,8 @@ export default function Presentation() {
           </span>
         </h2>
         <p className={styles.lead}>
-          Designing and orchestrating{" "}
-          <strong>scalable backend architectures</strong>, custom{" "}
-          <strong>Model Context Protocol (MCP) servers</strong>, and{" "}
-          <strong>autonomous AI workflows</strong> that streamline complex
-          engineering and business operations.
+          I build Go and TypeScript backends, MCP integrations, and practical AI
+          automations that hold up in production.
         </p>
       </div>
       <div className={styles.arrow}>

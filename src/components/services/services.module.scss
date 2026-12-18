@@ -1,0 +1,76 @@
+.servicesSection {
+  max-width: var(--maxWidth);
+  margin: 5rem auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 1.75rem;
+
+  @media (max-width: 960px) {
+    grid-template-columns: 1fr;
+    gap: 1.15rem;
+  }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.65rem 1.5rem;
+  background-color: var(--bg-surface);
+  border: 1px solid rgba(224, 122, 95, 0.2);
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.65);
+  transition: border-color 0.25s ease, transform 0.25s ease,
+    box-shadow 0.25s ease;
+
+  &:hover {
+    border-color: var(--accent-primary);
+    transform: translateY(-3px);
+    box-shadow: 0 16px 34px -18px rgba(224, 122, 95, 0.22);
+  }
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.cardCode {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--accent-secondary);
+}
+
+.cardAccent {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(224, 122, 95, 0.5) 0%,
+    rgba(242, 204, 143, 0.08) 100%
+  );
+}
+
+.cardTitle {
+  margin: 0 0 0.85rem 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--fg-default);
+}
+
+.cardDescription {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--fg-secondary);
+}

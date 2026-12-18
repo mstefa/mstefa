@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="800" height="450" fill="#121316"/>
+  <line x1="0" y1="450" x2="450" y2="0" stroke="#1C1E24" stroke-width="1.5"/>
+  <line x1="350" y1="450" x2="800" y2="0" stroke="#1C1E24" stroke-width="1.5"/>
+  <g transform="translate(52, 64)">
+    <rect x="0" y="0" width="320" height="322" rx="10" fill="#1C1E24" stroke="#2E323D" stroke-width="1.5"/>
+    <rect x="20" y="20" width="132" height="26" rx="4" fill="#121316" stroke="#E07A5F" stroke-width="1"/>
+    <text x="86" y="37" fill="#E07A5F" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" text-anchor="middle">CFDI_INVOICE.XML</text>
+    <text x="300" y="37" fill="#8E929F" font-family="ui-monospace, monospace" font-size="10" text-anchor="end">UTF-8</text>
+    <g transform="translate(22, 72)" font-family="ui-monospace, monospace" font-size="11">
+      <text x="0" y="0" fill="#8E929F">&lt;?xml version="1.0"?&gt;</text>
+      <text x="0" y="24" fill="#E07A5F">&lt;Comprobante</text>
+      <text x="16" y="44" fill="#F2CC8F">Tipo=<tspan fill="#D1D5DB">"I"</tspan></text>
+      <text x="16" y="64" fill="#F2CC8F">Total=<tspan fill="#D1D5DB">"14850.00"</tspan></text>
+      <text x="16" y="84" fill="#F2CC8F">Moneda=<tspan fill="#D1D5DB">"MXN"</tspan>&gt;</text>
+      <text x="16" y="108" fill="#E07A5F">&lt;Emisor</text>
+      <text x="32" y="128" fill="#F2CC8F">Rfc=<tspan fill="#D1D5DB">"XAXX010101000"</tspan>/&gt;</text>
+      <text x="16" y="152" fill="#E07A5F">&lt;TimbreFiscal</text>
+      <text x="32" y="172" fill="#F2CC8F">Status=<tspan fill="#4ADE80">"VERIFIED"</tspan>/&gt;</text>
+      <text x="0" y="196" fill="#E07A5F">&lt;/Comprobante&gt;</text>
+    </g>
+    <rect x="20" y="290" width="280" height="12" rx="6" fill="#121316"/>
+    <rect x="20" y="290" width="280" height="12" rx="6" fill="#E07A5F"/>
+  </g>
+  <g transform="translate(400, 225)">
+    <circle cx="0" cy="0" r="28" fill="#121316" stroke="#F2CC8F" stroke-width="2"/>
+    <path d="M -8 -4 L 8 -4 L 4 -9 M 8 4 L -8 4 L -4 9" fill="none" stroke="#F2CC8F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(454, 64)">
+    <rect x="0" y="0" width="294" height="94" rx="8" fill="#1C1E24" stroke="#F2CC8F" stroke-width="1.4"/>
+    <rect x="16" y="16" width="84" height="20" rx="4" fill="#F2CC8F"/>
+    <text x="58" y="30" fill="#121316" font-family="ui-monospace, monospace" font-size="9.5" font-weight="800" text-anchor="middle">ACCREDITED</text>
+    <text x="278" y="30" fill="#8E929F" font-family="ui-monospace, monospace" font-size="10" text-anchor="end">0.8s</text>
+    <text x="16" y="56" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Electronic Tax Invoice</text>
+    <text x="16" y="75" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="10">Schema validated · ERP synced</text>
+    <rect x="0" y="114" width="294" height="94" rx="8" fill="#1C1E24" stroke="#2E323D" stroke-width="1.4"/>
+    <rect x="16" y="130" width="84" height="20" rx="4" fill="#E07A5F"/>
+    <text x="58" y="144" fill="#121316" font-family="ui-monospace, monospace" font-size="9.5" font-weight="800" text-anchor="middle">SCHEDULED</text>
+    <text x="278" y="144" fill="#8E929F" font-family="ui-monospace, monospace" font-size="10" text-anchor="end">AUTO</text>
+    <text x="16" y="170" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Driver Pre-Invoice Payout</text>
+    <text x="16" y="189" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="10">Approval verified · Deadline surfaced</text>
+    <rect x="0" y="228" width="294" height="94" rx="8" fill="#1C1E24" stroke="#2E323D" stroke-width="1.4"/>
+    <rect x="16" y="244" width="84" height="20" rx="4" fill="#2E323D"/>
+    <text x="58" y="258" fill="#F2CC8F" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" text-anchor="middle">CONFIRMED</text>
+    <text x="278" y="258" fill="#8E929F" font-family="ui-monospace, monospace" font-size="10" text-anchor="end">CONSENT</text>
+    <text x="16" y="284" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Post-Purchase Delivery</text>
+    <text x="16" y="303" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="10">Ownership checked · Claims unblocked</text>
+  </g>
+</svg>

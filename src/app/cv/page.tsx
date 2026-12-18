@@ -31,6 +31,16 @@ export default function CvPage() {
             <span>{cvData.contact.location} | </span>
             <span>
               <a
+                href={`https://${cvData.contact.website}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {cvData.contact.website}
+              </a>
+              {" | "}
+            </span>
+            <span>
+              <a
                 href={`https://${cvData.contact.linkedin}`}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -43,17 +53,15 @@ export default function CvPage() {
 
         <section className={styles.section}>
           <p className={styles.mainDescription}>
-            As a Software Engineer, I prioritize creating robust and valuable
-            software, specializing in the development of scalable systems and AI
-            agents. I have experience leading high-performance teams developing
-            full-stack web applications and building projects with NodeJS,
-            TypeScript, Go, Java, and React. I am committed to continual growth
-            and embrace best practices such as TDD, CI/CD, Hexagonal
-            architecture, and Agile methodologies. By actively leveraging
-            AI-driven development tools to optimize my workflow, and integrating
-            cutting-edge technologies like Generative AI, I thrive on challenges
-            and am dedicated to fostering an environment of innovation and
-            excellence.
+            Backend Software Engineer focused on AI agents, Model Context
+            Protocol (MCP) infrastructure, and process automation in Go,
+            TypeScript, and Node.js. At Mercado Libre, I build and maintain the
+            backend integrations and evaluation tooling behind high-volume
+            customer support assistants across Latin America. I also partner
+            with businesses to automate manual operational workflows and connect
+            legacy systems. Previously worked as an Aeronautical Engineer
+            (Siemens, Airbus), bringing a practical, fault-tolerant engineering
+            approach to software architecture.
           </p>
         </section>
 
@@ -65,7 +73,9 @@ export default function CvPage() {
               <div key={i} className={styles.div}>
                 <div>
                   <strong>{exp.title}</strong>, {exp.company}
-                  <span className={styles.span}>{exp.timeRange}</span>
+                  <span className={styles.span}>
+                    {exp.timeRange.replace("->", "–")}
+                  </span>
                 </div>
                 <ul className={styles.ul}>
                   {exp.itemsDescriptions.map((d, j) => (
@@ -92,11 +102,11 @@ export default function CvPage() {
         </section>
 
         <section className={styles.section}>
-          <h3 className={styles.h3}>Skills</h3>
+          <h3 className={styles.h3}>Technical Skills &amp; Languages</h3>
           <ul className={styles.ul}>
-            {cvData.skills.map((d, j) => (
-              <li key={j} className={styles.li}>
-                · {d}
+            {cvData.skillCategories.map((group) => (
+              <li key={group.category} className={styles.li}>
+                · <strong>{group.category}:</strong> {group.items.join(", ")}
               </li>
             ))}
           </ul>

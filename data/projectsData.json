@@ -1,71 +1,78 @@
 {
-  "_comment": " recopilatory information of project built by me. TECHNOLOGIES: main tech used (no more that 5), MAIN: will be show in main project, if not it will be show on a second part. SHOW: if false will not be render",
+  "_comment": "Portfolio case studies and production projects. MAIN: shown in main projects section. SHOW: if false will not be rendered.",
   "projects": [
     {
-      "id": 4,
-      "name": "Sneakers shop",
-      "description": "It is a project launched in just one month and carried out by a team of nine developers. The aim of the project was to create an e-commerce from scratch as a final project of the Henry Bootcamp. On it, it was decided to use TypeScript and GraphQL.",
+      "id": "case-study-mcp-platform",
+      "name": "MCP Server Fleet & Modular AI Platform",
+      "subtitle": "Typed Go tool contracts and versioned rules for high-volume support assistants.",
+      "description": "Built a set of Go-based Model Context Protocol (MCP) servers and a modular Skills setup powering customer support assistants across Latin America. Replaced brittle text parsing and runtime config drift with typed tool contracts, batched core API calls, and versioned business rules.",
       "technologies": [
-        "TypeScipt",
-        "React",
-        "GraphQL",
-        "Express",
-        "Sequelize"
+        "Go",
+        "MCP",
+        "Clean Architecture",
+        "REST / GraphQL",
+        "Observability"
       ],
-      "img": "./images/Sneakers.webp",
-      "repository": "https://github.com/mstefa/sneakersShop",
-      "page": "https://shoes-g1.vercel.app/",
-      "year": 2021,
+      "img": "/images/projects/case-study-mcp-platform.svg",
+      "repository": "",
+      "page": "",
+      "year": 2026,
       "main": true,
       "show": true
     },
     {
-      "id": 3,
-      "name": "PokeApp",
-      "description": "A individual project of a complete app, including the API and the client. Its aim was to create an interactive database for Pokémon’s fans implementing the technologies learned at Henry Bootcamp.",
+      "id": "case-study-llm-eval",
+      "name": "Multi-Turn LLM Evaluation & Telemetry Tooling",
+      "subtitle": "CSV-driven conversation replay, funnel instrumentation, and release attribution.",
+      "description": "Built a CLI/marketplace plugin to replay single- and multi-turn conversations from CSV test suites, alongside funnel tracking and release attribution on MCP tool calls. Used it to catch false-deflection blind spots and trace latency spikes in production.",
+      "technologies": [
+        "Go",
+        "TypeScript",
+        "LLM Evaluation",
+        "BigQuery",
+        "Structured Logging"
+      ],
+      "img": "/images/projects/case-study-llm-eval.svg",
+      "repository": "",
+      "page": "",
+      "year": 2026,
+      "main": true,
+      "show": true
+    },
+    {
+      "id": "case-study-process-automation",
+      "name": "Automated Invoicing, Payouts & Post-Purchase Flows",
+      "subtitle": "Direct integrations between support interfaces, XML tax invoicing, and billing APIs.",
+      "description": "Connected conversational interfaces and web forms directly to billing, tax-invoicing (XML), and logistics APIs—turning manual support tickets and back-office lookups into automated self-service flows with clean handoff to human agents when needed.",
+      "technologies": [
+        "Go",
+        "Node.js",
+        "TypeScript",
+        "API Integration",
+        "Workflow Automation"
+      ],
+      "img": "/images/projects/case-study-process-automation.svg",
+      "repository": "",
+      "page": "",
+      "year": 2026,
+      "main": true,
+      "show": true
+    },
+    {
+      "id": "pokeapp",
+      "name": "PokeApp — Full-Stack Pokédex & API Explorer",
+      "subtitle": "Interactive full-stack database and REST API built for Pokémon fans.",
+      "description": "End-to-end web application featuring a custom Node.js/Express REST API, PostgreSQL/Sequelize persistence, and a responsive React/Redux client with dynamic filtering, sorting, and custom creature creation. Maintained live in production.",
       "technologies": [
         "React",
         "Redux",
-        "Node",
+        "Node.js",
         "Express",
-        "Sequelize"
+        "PostgreSQL"
       ],
       "img": "./images/pokemon.gif",
       "repository": "https://github.com/mstefa/PokeApp",
       "page": "https://pokeapp-client.mstefanutti24-cf.workers.dev/",
-      "year": 2021,
-      "main": true,
-      "show": true
-    },
-    {
-      "id": 2,
-      "name": "Movies App",
-      "description": "A nice project that permit to find all movies saved on the OMDb API and save your favorite ones ",
-      "technologies": [
-        "React",
-        "Redux",
-        "React-Router",
-        "CSSModules"
-      ],
-      "img": "./images/movie.gif",
-      "repository": "https://github.com/mstefa/MoviesApp",
-      "page": "",
-      "year": 2021,
-      "main": true,
-      "show": true
-    },
-    {
-      "id": 1,
-      "name": "Weather App",
-      "description": "My first project using React.js. It allow to get Weather Data from any city in the world",
-      "technologies": [
-        "React",
-        "React-Router",
-        "CSSModules"
-      ],
-      "img": "./images/weather.gif",
-      "repository": "https://github.com/mstefa/Weather-Web-App",
-      "page": "https://mstefa.github.io/Weather-Web-App/",
       "year": 2021,
       "main": true,
       "show": true

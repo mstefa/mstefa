@@ -1,3 +1,8 @@
+export interface SkillCategory {
+  category: string;
+  items: string[];
+}
+
 export interface PersonalInfo {
   name: string;
   title: string;
@@ -12,4 +17,5 @@ export interface PersonalInfo {
   };
   technologies: string[];
   skills: string[];
+  skillCategories: SkillCategory[];
 }

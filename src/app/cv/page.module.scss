@@ -2,13 +2,14 @@
   font-family: Georgia, serif;
   max-width: 800px;
   margin: 40px auto;
-  background: #fff;
+  background: #ffffff;
+  color: #1c1e24;
   padding: 40px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
 }
 
 .header {
-  border-bottom: 2px solid #900;
+  border-bottom: 2px solid #e07a5f;
   margin-bottom: 24px;
   padding-bottom: 16px;
 }
@@ -16,23 +17,34 @@
 .h1 {
   margin: 0;
   font-size: 2.5rem;
-  color: #900;
+  color: #121316;
 }
 
 .h2 {
   margin: 8px 0 0 0;
   font-weight: normal;
   font-size: 1.2rem;
+  color: #c8644b;
 }
 
 .mainDescription {
   font-style: italic;
+  color: #1c1e24;
 }
 
 .div {
   margin-top: 12px;
   font-size: 1rem;
-  color: #333;
+  color: #1c1e24;
+
+  a {
+    color: #c8644b;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
 }
 
 .section {
@@ -40,9 +52,9 @@
 }
 
 .h3 {
-  color: #900;
+  color: #c8644b;
   margin-bottom: 0px;
-  margin-top:1px
+  margin-top: 1px;
 }
 
 .ul {
@@ -56,12 +68,13 @@
   p {
     margin: 0;
     font-style: italic;
+    color: #5a6070;
   }
 }
 
 .span {
   float: right;
-  color: #555;
+  color: #5a6070;
 }
 
 .downloadButton {
@@ -69,41 +82,42 @@
   bottom: 30px;
   right: 30px;
   padding: 12px 24px;
-  background-color: #900;
-  color: white;
-  border: none;
+  background-color: #121316;
+  color: #ffffff;
+  border: 1.5px solid #e07a5f;
   border-radius: 50px;
   cursor: pointer;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   font-size: 1rem;
   z-index: 1000;
-  transition: background-color 0.3s ease;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
 .downloadButton:hover {
-  background-color: #700;
+  background-color: #e07a5f;
+  border-color: #e07a5f;
 }
 
 @media print {
   .header {
-  margin-bottom: 14px;
-  padding-bottom: 8px;
-}
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+  }
 
-.h3 {
-  margin-bottom: 4px;
-}
+  .h3 {
+    margin-bottom: 4px;
+  }
 
-.ul {
-  margin-bottom: 2px;
-  margin-top: 1px;
-}
+  .ul {
+    margin-bottom: 2px;
+    margin-top: 1px;
+  }
 
-.li {
-  margin-bottom: 2px;
-}
+  .li {
+    margin-bottom: 2px;
+  }
 
-.downloadButton {
+  .downloadButton {
     display: none;
   }
 
@@ -111,5 +125,7 @@
     margin: 0;
     box-shadow: none;
     border: none;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 }

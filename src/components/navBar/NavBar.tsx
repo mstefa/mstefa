@@ -47,6 +47,9 @@ export default function NavBar() {
             <Link href="/#about">About me</Link>
           </li>
           <li>
+            <Link href="/#services">Services</Link>
+          </li>
+          <li>
             <Link href="/#jobs">Work</Link>
           </li>
           <li>
