@@ -11,6 +11,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Added 3 Avionics & Copper architecture SVG covers under `public/images/projects/`: `case-study-mcp-platform.svg`, `case-study-llm-eval.svg`, and `case-study-process-automation.svg`.
 - Created interactive `LogoHexM` SVG isotype component (`src/components/logo/LogoHexM.tsx`, `src/components/logo/logoHexM.module.scss`) featuring an open-base hexagon, 3 internal vertical bars forming an "M", and an afterburner hover animation (`thrustPulse` / `corePulse`).
 - Added SVG favicon (`public/favicon.svg`) with the new Hexagon M mark.
+- Added `.nvmrc` pinning Node.js `26` (Active LTS).
+- Added `"engines": { "node": ">=26.0.0" }` to `package.json`.
 - Added changelog update requirement prior to commits in `agents.md`.
 - Initialized `CHANGELOG.md`.
 - Added agent skill configuration and lockfile (`.agents/`, `skills-lock.json`).
@@ -33,6 +35,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   - Removed `assetPrefix: "."` from `next.config.js` and aligned `"dev"` script in `package.json` (`next dev --webpack`) so client hydration chunks load reliably in both dev and static export builds.
   - Hardened `Jobs` tab selector (`src/components/jobs/Jobs.tsx`, `src/components/jobs/jobs.module.scss`) with inline `--activeTabId` CSS custom properties, explicit hidden panel classes (`.tabPanelHidden`), `pointer-events: none` on `.highlight`, and safe handling for empty `companyWebSite` links.
   - Fixed HTML phrasing/nesting in `Icon.tsx` (`<span>` wrapper), `SocialMedia.tsx` (`<li>` wrapper for email link), and `About.tsx` (styled `<a>` button).
+- **Node.js 26 LTS Upgrade & Agent Documentation**:
+  - Updated GitHub Pages workflow (`.github/workflows/nextjs.yml`) to read Node version from `.nvmrc` (`node-version-file: ".nvmrc"`).
+  - Upgraded `@types/node` from `25.5.0` to `26.6.12` in `package.json` and `pnpm-lock.yaml`.
+  - Updated `agents.md` for Node.js `v26.x` / `nvm use`, aligned directory structure (`src/resources/`, removed nonexistent `src/application/`), and committed Next.js 16 managed agent rule/upgrade blocks.
 - **Security & Vulnerability Fixes**:
   - Configured dependency overrides in `pnpm-workspace.yaml` to remediate security advisories reported in GitHub Dependabot and `pnpm audit`:
     - Updated `css-what` to `>=8.1.0` (resolved to `8.1.0`) to fix 3 CSS selector parsing/serialization advisories (GHSA-4x64-245j-54h4 / Dependabot #178, GHSA-2xp8-p559-r942 / Dependabot #177, GHSA-9j36-46c5-8qff / Dependabot #176).
