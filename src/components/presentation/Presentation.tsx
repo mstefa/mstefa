@@ -23,7 +23,6 @@ export default function Presentation() {
             {t.presentation.roleSpecialty}
           </span>
         </h2>
-        <p className={styles.lead}>{t.presentation.lead}</p>
       </div>
       <div className={styles.arrow}>
         <a href="#about" aria-label={t.presentation.scrollAriaLabel}>

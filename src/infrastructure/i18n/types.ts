@@ -21,7 +21,6 @@ export interface Dictionary {
   presentation: {
     rolePrimary: string;
     roleSpecialty: string;
-    lead: string;
     scrollAriaLabel: string;
   };
   about: {

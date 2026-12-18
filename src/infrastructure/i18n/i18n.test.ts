@@ -13,7 +13,9 @@ describe("i18n dictionaries and repositories", () => {
       es.services.items.map((s) => s.code),
     );
     expect(en.nav.about).not.toBe(es.nav.about);
-    expect(en.presentation.lead).not.toBe(es.presentation.lead);
+    expect(en.presentation.roleSpecialty).not.toBe(
+      es.presentation.roleSpecialty,
+    );
   });
 
   it("loads localized jobs with matching IDs and defaults to English", () => {

@@ -71,6 +71,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   - Completed and checked off all checklist items in `docs/todo/04-prune-unused-svg-assets.md`.
 
 ### Removed
+- Removed the Services section (`<Services />`) from `src/app/page.tsx` and its `/#services` navigation link from `src/components/navBar/NavBar.tsx` for now.
+- Removed the hero `lead` subtitle from `src/components/presentation/Presentation.tsx`, `src/infrastructure/i18n/types.ts`, `src/infrastructure/i18n/en.ts`, and `src/infrastructure/i18n/es.ts` (and updated `src/infrastructure/i18n/i18n.test.ts`).
 - Removed third-party inspiration attribution from `Footer` (`src/components/footer/Footer.tsx`).
 - **Unused SVG Assets & Imports**:
   - Removed 13 unreferenced SVG assets from `src/resources/`: `arrow-left.svg`, `arrow-right.svg`, `check.svg`, `chevron-right.svg`, `chevron-up.svg`, `close.svg`, `codely.svg`, `facebook.svg`, `info.svg`, `instagram.svg`, `play.svg`, `tiktok.svg`, and `twitch.svg`.
