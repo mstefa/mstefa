@@ -21,6 +21,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 
 ### Changed
+- **About Me Copy Update**:
+  - Updated `about.paragraphs` in `src/infrastructure/i18n/en.ts` and `src/infrastructure/i18n/es.ts` to reflect a product-focused framing, services/integrations work, process automation value, and systems/bottlenecks perspective from Siemens and Airbus projects.
 - **Professional Branding, Experience & Case Studies Standardization**:
   - Standardized headline/title across Hero (`Presentation.tsx`), metadata (`layout.tsx`), and `personalData.json` to `"Senior Software Engineer — AI Agents & Process Automation"`, and rewrote Hero tagline, About Me (`About.tsx`), Services (`Services.tsx`), Mercado Libre bullets (`data/jobsData.json`), `/cv` summary (`src/app/cv/page.tsx`), case study copy (`data/projectsData.json`), and SVG footer labels in a direct engineering tone.
   - Updated Mercado Libre experience (`01-2026 -> Present`) in `data/jobsData.json` with the new role title, 6 impact bullets, and tags (`Go`, `MCP`, `AI Agents`, `Generative AI`, `Clean Architecture`, `Observability`).

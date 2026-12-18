@@ -18,16 +18,15 @@ export const en: Dictionary = {
   presentation: {
     rolePrimary: "Senior Software Engineer",
     roleSpecialty: "AI Agents & Process Automation",
-    lead: "I build Go and TypeScript backends, MCP integrations, and practical AI automations that hold up in production.",
     scrollAriaLabel: "Scroll to About section",
   },
   about: {
     title: "About Me",
     paragraphs: [
-      "I'm a backend-focused Software Engineer working on AI agents, Model Context Protocol (MCP) servers, and process automation.",
-      "Right now at Mercado Libre, I build the backend and MCP integrations behind our Customer Experience assistants—connecting LLMs to core transactional systems, shipping self-service flows, and building evaluation tools so we can catch regressions before users do.",
-      "Outside of my day job, I help companies automate repetitive operational work. Most businesses don't need a flashy AI demo; they need their ERP, billing, and support tools to talk to each other without someone copying and pasting data all day. That's what I build.",
-      "Before moving into software, I worked as an Aeronautical Engineer on projects for Siemens and Airbus. That background stuck with me: I like modular architectures, clear error handling, and systems you can actually debug when things go wrong at 2 AM.",
+      "I'm a product-focused Software Engineer working on AI agents and process automation.",
+      "Right now at Mercado Libre, I build the services and integrations behind our Customer Experience assistants—connecting LLMs to core transactional systems, shipping self-service flows, and building evaluation tools so we can catch regressions before users do.",
+      "Outside of my day job, I help companies improve their processes and automate repetitive operational work, freeing up their time to focus on creating value.",
+      "My early career was in industries outside of software, working on projects for Siemens and Airbus. That background gave me a pragmatic mindset and a broader perspective for understanding complex systems and processes—and spotting their bottlenecks.",
     ],
     profileAlt: "Matías Stefanutti profile photo",
     resumeButton: "Resume",

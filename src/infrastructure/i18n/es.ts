@@ -18,16 +18,15 @@ export const es: Dictionary = {
   presentation: {
     rolePrimary: "Ingeniero de Software Senior",
     roleSpecialty: "Agentes de IA y Automatización de Procesos",
-    lead: "Desarrollo backends en Go y TypeScript, integraciones MCP y automatizaciones prácticas con IA diseñadas para producción.",
     scrollAriaLabel: "Ir a la sección Sobre mí",
   },
   about: {
     title: "Sobre mí",
     paragraphs: [
-      "Soy un Ingeniero de Software enfocado en backend que trabaja en agentes de IA, servidores Model Context Protocol (MCP) y automatización de procesos.",
-      "Actualmente en Mercado Libre construyo el backend y las integraciones MCP detrás de nuestros asistentes de Customer Experience: conectando LLMs a sistemas transaccionales core, implementando flujos de autogestión y desarrollando herramientas de evaluación para detectar regresiones antes que los usuarios.",
-      "Fuera de mi trabajo diario, ayudo a empresas a automatizar tareas operativas repetitivas. La mayoría de los negocios no necesita una demo llamativa de IA; necesita que su ERP, facturación y soporte se comuniquen entre sí sin que alguien copie y pegue datos todo el día. Eso es lo que construyo.",
-      "Antes de pasarme al software, trabajé como Ingeniero Aeronáutico en proyectos para Siemens y Airbus. Esa experiencia me quedó marcada: prefiero arquitecturas modulares, manejo claro de errores y sistemas que realmente se puedan depurar cuando algo falla a las 2 AM.",
+      "Soy un Ingeniero de Software enfocado en producto que trabaja en agentes de IA y automatización de procesos.",
+      "Actualmente en Mercado Libre construyo los servicios y las integraciones detrás de nuestros asistentes de Customer Experience: conectando LLMs a sistemas transaccionales core, implementando flujos de autogestión y desarrollando herramientas de evaluación para detectar regresiones antes que los usuarios.",
+      "Fuera de mi trabajo diario, ayudo a empresas a mejorar sus procesos y automatizar el trabajo operativo repetitivo, para que puedan enfocar su energía en crear valor.",
+      "Mis primeras experiencias fueron en industrias alejadas del software, trabajando en proyectos para Siemens y Airbus. Ese recorrido me dio un enfoque pragmático y una visión más amplia para entender sistemas y procesos complejos, e identificar sus cuellos de botella.",
     ],
     profileAlt: "Foto de perfil de Matías Stefanutti",
     resumeButton: "Currículum",
