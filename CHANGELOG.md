@@ -21,6 +21,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 
 ### Changed
+- **Language Selector Dropdown & Placement**:
+  - Converted `LanguageSwitch` (`src/components/languageSwitch/LanguageSwitch.tsx`, `languageSwitch.module.scss`) into a compact, extensible dropdown menu driven by `SUPPORTED_LOCALES`, and moved it from `NavBar` (`src/components/navBar/NavBar.tsx`, `navBar.module.scss`) into `Footer` (`src/components/footer/Footer.tsx`, `footer.module.scss`).
 - **About Me Copy Update**:
   - Updated `about.paragraphs` in `src/infrastructure/i18n/en.ts` and `src/infrastructure/i18n/es.ts` to reflect a product-focused framing, services/integrations work, process automation value, and systems/bottlenecks perspective from Siemens and Airbus projects.
 - **Professional Branding, Experience & Case Studies Standardization**:

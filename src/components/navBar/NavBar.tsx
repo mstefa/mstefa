@@ -3,7 +3,6 @@ import React, { useEffect } from "react";
 import styles from "./navBar.module.scss";
 import { Icon } from "../icon/Icon";
 import { LogoHexM } from "../logo/LogoHexM";
-import { LanguageSwitch } from "../languageSwitch/LanguageSwitch";
 import { useLocale } from "../i18n/LocaleProvider";
 import Link from "next/link";
 
@@ -70,10 +69,6 @@ export default function NavBar() {
               </Link>
             </li>
           </ul>
-        </div>
-
-        <div className={styles.languageControl}>
-          <LanguageSwitch onSelect={closeMenu} />
         </div>
 
         <button

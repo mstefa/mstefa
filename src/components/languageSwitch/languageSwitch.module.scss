@@ -1,28 +1,28 @@
 .switcher {
+  position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 0.15rem;
-  padding: 0.18rem;
+}
+
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.55rem;
   border-radius: 999px;
   background-color: var(--bg-surface);
   border: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-.option {
-  border: 0;
-  border-radius: 999px;
-  padding: 0.25rem 0.6rem;
-  font-size: 0.78rem;
+  color: var(--fg-secondary);
+  font-size: 0.72rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.05em;
   line-height: 1;
   cursor: pointer;
-  background-color: transparent;
-  color: var(--fg-secondary);
-  transition: background-color 0.2s ease, color 0.2s ease;
+  transition: border-color 0.2s ease, color 0.2s ease;
 
   &:hover {
     color: var(--fg-default);
+    border-color: rgba(255, 255, 255, 0.18);
   }
 
   &:focus-visible {
@@ -31,12 +31,85 @@
   }
 }
 
-.optionActive {
-  @extend .option;
-  background-color: var(--accent-primary);
-  color: var(--bg-default);
+.globe {
+  opacity: 0.8;
+  flex-shrink: 0;
+}
+
+.chevron {
+  opacity: 0.7;
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.chevronOpen {
+  @extend .chevron;
+  transform: rotate(180deg);
+}
+
+.menu {
+  position: absolute;
+  bottom: calc(100% + 0.4rem);
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: 7.5rem;
+  margin: 0;
+  padding: 0.25rem;
+  list-style: none;
+  border-radius: 0.5rem;
+  background-color: var(--bg-surface);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.38rem 0.55rem;
+  border: 0;
+  border-radius: 0.35rem;
+  background-color: transparent;
+  color: var(--fg-secondary);
+  font-size: 0.75rem;
+  line-height: 1.2;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
 
   &:hover {
-    color: var(--bg-default);
+    background-color: rgba(255, 255, 255, 0.06);
+    color: var(--fg-default);
   }
+
+  &:focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: -2px;
+  }
+}
+
+.itemActive {
+  @extend .item;
+  color: var(--accent-primary);
+  background-color: rgba(224, 122, 95, 0.1);
+
+  &:hover {
+    background-color: rgba(224, 122, 95, 0.14);
+    color: var(--accent-primary);
+  }
+}
+
+.itemCode {
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  min-width: 1.25rem;
+}
+
+.itemLabel {
+  font-weight: 400;
 }
